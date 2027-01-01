@@ -1,0 +1,61 @@
+{
+ "budget": 60000000000.0,
+ "selected_fixes": 99,
+ "selected_cost": 59998018610.0,
+ "selected_benefit": 48920821326.0,
+ "payback_months": 14.7,
+ "lgas_covered": 73,
+ "at_risk_total": 98739107719.06357,
+ "ramp": [
+  {
+   "quarter": "Q1 2027",
+   "spend": 14863818610.0,
+   "protected": 2576592446.125
+  },
+  {
+   "quarter": "Q2 2027",
+   "spend": 14393200000.0,
+   "protected": 6397701871.375
+  },
+  {
+   "quarter": "Q3 2027",
+   "spend": 15019500000.0,
+   "protected": 8794886503.75
+  },
+  {
+   "quarter": "Q4 2027",
+   "spend": 15721500000.0,
+   "protected": 11088879744.25
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "Diesel +20%",
+   "ebitda_ngn": -38401573699.384
+  },
+  {
+   "scenario": "Diesel spike repeats (2 months at \u20a63,000/L)",
+   "ebitda_ngn": -22276879446.78667
+  },
+  {
+   "scenario": "Airtime-lending pause (4 months)",
+   "ebitda_ngn": -18318652534.193806
+  },
+  {
+   "scenario": "Compensation rules tightened (credits x2)",
+   "ebitda_ngn": -19496579330.0
+  },
+  {
+   "scenario": "Fix-first plan delivered (full-year effect)",
+   "ebitda_ngn": 48920821326.0
+  }
+ ],
+ "spend_by_fix": {
+  "Capacity (carrier add / small cells)": 27000000000.0,
+  "Solar hybrid + lithium": 22944000000.0,
+  "Fibre route diversity": 8322600000.0,
+  "Churn save-offers (top 10% scores)": 886218610.0,
+  "Billing transparency (usage alerts, renewal opt-in)": 450000000.0,
+  "Site security upgrade": 395200000.0
+ }
+}

@@ -1,0 +1,71 @@
+{
+  "name": "SignalEdge - Teal Glass",
+  "dataColors": [
+    "#0F9488",
+    "#5EEAD4",
+    "#7C6CF2",
+    "#E59A1D",
+    "#EF5D6A",
+    "#94A3B8",
+    "#0B6F66",
+    "#C4B5FD"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#10201F",
+  "tableAccent": "#0F9488",
+  "good": "#16A34A",
+  "neutral": "#E59A1D",
+  "bad": "#EF5D6A",
+  "maximum": "#0B6F66",
+  "center": "#5EEAD4",
+  "minimum": "#DFF3EF",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#344241"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#10201F"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#10201F"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#10201F"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+Revenue =
+SUM ( Monthly[rev_total] )
+
+Data Revenue =
+SUM ( Monthly[rev_data] )
+
+EBITDA =
+SUM ( Monthly[ebitda] )
+
+EBITDA Margin =
+DIVIDE ( [EBITDA], [Revenue] )
+
+ARPU =
+AVERAGE ( Monthly[arpu] )
+
+Airtel Customers =
+CALCULATE ( SUM ( Monthly[subs] ), LASTDATE ( Monthly[month_date] ) )
+
+NCC Lines =
+CALCULATE ( SUM ( Monthly[ncc_lines] ), LASTDATE ( Monthly[month_date] ) )
+
+Complaints =
+SUM ( Complaints[complaints] )
+
+Network Quality Complaints =
+CALCULATE ( [Complaints], Complaints[category] IN { "Poor voice / no signal", "Poor data / slow internet", "Call drops" } )
+
+Network Quality Share =
+DIVIDE ( [Network Quality Complaints], [Complaints] )
+
+Airtime Credits =
+SUM ( Monthly[credits] )
+
+Subscribers Credited =
+SUM ( Monthly[compensated_subs] )
+
+LGA Breaches =
+COUNTROWS ( Breaches )
+
+Breach Days =
+SUM ( Breaches[days] )
+
+Fibre Cuts =
+SUM ( Monthly[fibre_cuts] )
+
+Outage Revenue Lost =
+SUM ( Monthly[outage_rev_lost] )
+
+Energy Cost =
+SUM ( Monthly[energy_cost] )
+
+Avg Diesel Price =
+AVERAGE ( Monthly[diesel_price] )
+
+Naira at Risk =
+SUM ( LGA[at_risk] )
+
+Plan Cost =
+CALCULATE ( SUM ( FixPlan[cost] ), FixPlan[selected] = 1 )
+
+Plan Benefit =
+CALCULATE ( SUM ( FixPlan[benefit] ), FixPlan[selected] = 1 )
+
+Plan Payback Months =
+DIVIDE ( [Plan Cost], [Plan Benefit] / 12 )
+
+Leakage =
+SUM ( Monthly[leakage_ngn] )

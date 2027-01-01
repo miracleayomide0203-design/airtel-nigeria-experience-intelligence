@@ -1,0 +1,61 @@
+{
+  "churn": {
+    "auc": 0.7915,
+    "avg_precision": 0.322,
+    "top_decile_lift": 5.03,
+    "top_decile_capture": 0.5028,
+    "base_rate": 0.0451,
+    "train_rows": 481378,
+    "test_rows": 47521,
+    "test_snapshot": "2026-09",
+    "score_snapshot": "2026-12",
+    "importance": {
+      "spend_ratio_3m": 0.0958,
+      "tenure_m": 0.0239,
+      "spend": 0.0199,
+      "dual_sim": 0.0186,
+      "spend_trend": 0.0117,
+      "complaints_3m": 0.0014,
+      "breach_days_3m": 0.0011,
+      "gb_ratio_3m": 0.0007,
+      "depletion_3m": 0.0,
+      "recharge_ratio": -0.001
+    }
+  },
+  "breach_warning": {
+    "auc": 0.6934,
+    "precision_top10_per_week": 0.088,
+    "recall_top10": 0.1864,
+    "base_rate": 0.0295,
+    "train_rows": 20160,
+    "test_rows": 4000,
+    "scored_week": "2026-12-28"
+  },
+  "simbox": {
+    "precision_at_k": 0.8711,
+    "k": 760,
+    "flagged": 816,
+    "flag_precision": 0.837,
+    "flag_recall": 0.8987,
+    "lines_scored": 40760
+  },
+  "depletion_audit": {
+    "cases": 1057,
+    "billing_fault_share": 0.404,
+    "genuine_usage_share": 0.596,
+    "refund_ngn_sample": 849435.0,
+    "root_causes": {
+      "Background / auto-play usage": 0.596,
+      "Bundle auto-renewal": 0.1958,
+      "VAS deduction": 0.1306,
+      "Rating error": 0.0776
+    }
+  },
+  "elasticity": {
+    "Business & postpaid": -0.178,
+    "Heavy streamer": -0.259,
+    "Mass prepaid": -0.317,
+    "Rural value": -0.486,
+    "Youth data": -0.372
+  }
+}

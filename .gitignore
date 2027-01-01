@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+database/*.db
+reports/shots/
+reports/dashboard_png/_*
+.pytest_cache/
+data/processed/customer_month_enriched.csv.gz

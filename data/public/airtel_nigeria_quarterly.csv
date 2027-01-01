@@ -1,0 +1,10 @@
+quarter,first_month,revenue_usd_m,voice_usd_m,data_usd_m,other_usd_m,ebitda_usd_m,capex_usd_m,customers_m,data_customers_m,arpu_usd,basis,source,ebitda_margin_pct
+H1 FY25,2024-04,489,209,229,51,238,75,,,,derived: 9M FY25 minus Q3 FY25 (six months),https://www.lse.co.uk/rns/3rd-quarter-results-ggxe5f88pcjt857.html,48.7
+Q3 FY25,2024-10,249,106,115,28,122,28,52.1,28.2,1.7,reported (prior-year column),https://www.lse.co.uk/rns/3rd-quarter-results-ggxe5f88pcjt857.html,49.0
+Q4 FY25,2025-01,307,133,139,35,162,64,53.3,29.1,1.9,reported (prior-year column),https://www.lse.co.uk/rns/final-results-9unx42cmt3dbkxn.html,52.8
+Q1 FY26,2025-04,332,134,165,33,185,39,,,,derived: H1 FY26 minus Q2 FY26,https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Q2-2027/Press-release-H127_FINAL.pdf,55.7
+Q2 FY26,2025-07,365,134,192,39,208,35,53.6,29.5,2.3,reported (prior-year column),https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Q2-2027/Press-release-H127_FINAL.pdf,57.0
+Q3 FY26,2025-10,426,164,219,43,247,92,56.2,30.5,2.6,reported,https://www.lse.co.uk/rns/3rd-quarter-results-ggxe5f88pcjt857.html,58.0
+Q4 FY26,2026-01,475,182,244,49,284,83,58.3,31.4,2.8,reported,https://www.lse.co.uk/rns/final-results-9unx42cmt3dbkxn.html,59.8
+Q1 FY27,2026-04,498,191,263,44,292,127,,,,derived: H1 FY27 minus Q2 FY27,https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Q2-2027/Press-release-H127_FINAL.pdf,58.8
+Q2 FY27,2026-07,510,179,281,50,294,50,61.7,32.9,2.8,reported,https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Q2-2027/Press-release-H127_FINAL.pdf,57.5

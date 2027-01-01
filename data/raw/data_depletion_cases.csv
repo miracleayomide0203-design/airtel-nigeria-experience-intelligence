@@ -1,0 +1,1058 @@
+customer_id,month,metered_gb,billed_gb,root_cause,refund_ngn
+C001638,2024-01,5.334,9.98,VAS deduction,1533.0
+C002764,2024-01,0.212,0.223,Background / auto-play usage,0.0
+C005470,2024-01,14.446,15.283,Background / auto-play usage,0.0
+C005659,2024-01,10.423,10.779,Background / auto-play usage,0.0
+C008313,2024-01,8.57,9.055,Background / auto-play usage,0.0
+C010494,2024-01,15.248,15.903,Background / auto-play usage,0.0
+C010594,2024-01,3.967,4.08,Background / auto-play usage,0.0
+C015567,2024-01,0.573,0.576,Background / auto-play usage,0.0
+C016477,2024-01,5.9,6.102,Background / auto-play usage,0.0
+C020477,2024-01,7.403,7.621,Background / auto-play usage,0.0
+C025658,2024-01,0.549,0.56,Background / auto-play usage,0.0
+C028201,2024-01,5.741,6.004,Background / auto-play usage,0.0
+C034884,2024-01,3.412,4.108,Bundle auto-renewal,230.0
+C036354,2024-01,1.872,1.946,Background / auto-play usage,0.0
+C038375,2024-01,3.997,7.407,Rating error,1125.0
+C046415,2024-01,3.29,3.34,Background / auto-play usage,0.0
+C047362,2024-01,4.935,7.311,Bundle auto-renewal,784.0
+C052867,2024-01,6.625,11.616,Bundle auto-renewal,1647.0
+C055024,2024-01,4.014,4.218,Background / auto-play usage,0.0
+C057760,2024-01,3.62,3.684,Background / auto-play usage,0.0
+C060785,2024-01,2.328,2.45,Background / auto-play usage,0.0
+C063146,2024-01,4.799,8.596,VAS deduction,1253.0
+C064448,2024-01,3.69,4.899,Bundle auto-renewal,399.0
+C065326,2024-01,2.031,3.093,Bundle auto-renewal,350.0
+C067311,2024-01,3.461,3.482,Background / auto-play usage,0.0
+C069761,2024-01,8.702,15.226,Bundle auto-renewal,2153.0
+C070019,2024-01,3.292,3.482,Background / auto-play usage,0.0
+C073286,2024-01,11.787,12.458,Background / auto-play usage,0.0
+C001424,2024-02,14.183,17.132,Bundle auto-renewal,978.0
+C006034,2024-02,4.614,4.745,Background / auto-play usage,0.0
+C010454,2024-02,2.621,4.665,Bundle auto-renewal,678.0
+C012198,2024-02,7.391,7.469,Background / auto-play usage,0.0
+C013222,2024-02,1.659,3.006,VAS deduction,447.0
+C015459,2024-02,0.517,0.519,Background / auto-play usage,0.0
+C017690,2024-02,21.468,22.316,Background / auto-play usage,0.0
+C018021,2024-02,11.416,12.053,Background / auto-play usage,0.0
+C023272,2024-02,0.2,0.21,Background / auto-play usage,0.0
+C024288,2024-02,2.433,2.574,Background / auto-play usage,0.0
+C027649,2024-02,4.862,4.895,Background / auto-play usage,0.0
+C027696,2024-02,4.724,7.301,VAS deduction,855.0
+C030045,2024-02,14.229,14.417,Background / auto-play usage,0.0
+C034627,2024-02,9.569,15.036,VAS deduction,1814.0
+C038178,2024-02,5.69,6.913,VAS deduction,406.0
+C041413,2024-02,0.966,0.983,Background / auto-play usage,0.0
+C043334,2024-02,9.216,17.158,Bundle auto-renewal,2635.0
+C047498,2024-02,1.506,1.514,Background / auto-play usage,0.0
+C048683,2024-02,6.618,7.001,Background / auto-play usage,0.0
+C050248,2024-02,2.572,2.594,Background / auto-play usage,0.0
+C050717,2024-02,1.554,1.587,Background / auto-play usage,0.0
+C056830,2024-02,2.306,2.807,Rating error,166.0
+C062742,2024-02,2.912,2.93,Background / auto-play usage,0.0
+C065213,2024-02,3.17,5.998,Bundle auto-renewal,938.0
+C068003,2024-02,7.667,9.135,Bundle auto-renewal,487.0
+C071599,2024-02,4.634,8.69,Bundle auto-renewal,1346.0
+C071700,2024-02,4.66,4.712,Background / auto-play usage,0.0
+C077599,2024-02,3.052,3.799,Bundle auto-renewal,248.0
+C003825,2024-03,1.083,1.46,Bundle auto-renewal,126.0
+C004887,2024-03,5.416,5.687,Background / auto-play usage,0.0
+C005822,2024-03,5.336,5.496,Background / auto-play usage,0.0
+C007835,2024-03,28.071,29.111,Background / auto-play usage,0.0
+C009905,2024-03,3.017,4.904,Rating error,629.0
+C016411,2024-03,2.497,2.504,Background / auto-play usage,0.0
+C016512,2024-03,4.628,4.902,Background / auto-play usage,0.0
+C021624,2024-03,2.105,2.702,Bundle auto-renewal,199.0
+C022848,2024-03,1.11,1.167,Background / auto-play usage,0.0
+C023434,2024-03,1.08,1.785,VAS deduction,235.0
+C030194,2024-03,4.127,4.266,Background / auto-play usage,0.0
+C033117,2024-03,0.2,0.2,Background / auto-play usage,0.0
+C035856,2024-03,5.756,10.926,VAS deduction,1725.0
+C037404,2024-03,10.15,10.712,Background / auto-play usage,0.0
+C043246,2024-03,1.478,1.499,Background / auto-play usage,0.0
+C045712,2024-03,0.2,0.326,VAS deduction,42.0
+C049115,2024-03,3.79,6.266,VAS deduction,826.0
+C049256,2024-03,8.738,9.041,Background / auto-play usage,0.0
+C054173,2024-03,2.835,2.907,Background / auto-play usage,0.0
+C055204,2024-03,16.873,31.923,VAS deduction,5021.0
+C060272,2024-03,3.441,5.12,Bundle auto-renewal,560.0
+C065355,2024-03,21.78,30.662,VAS deduction,2963.0
+C066850,2024-03,12.766,18.752,Bundle auto-renewal,1997.0
+C068222,2024-03,3.799,3.842,Background / auto-play usage,0.0
+C003468,2024-04,27.385,42.353,Bundle auto-renewal,5022.0
+C010242,2024-04,0.2,0.204,Background / auto-play usage,0.0
+C011896,2024-04,0.828,0.851,Background / auto-play usage,0.0
+C023098,2024-04,2.615,3.94,VAS deduction,444.0
+C023172,2024-04,2.305,2.412,Background / auto-play usage,0.0
+C025896,2024-04,4.123,7.695,Rating error,1198.0
+C027713,2024-04,0.86,1.578,Bundle auto-renewal,241.0
+C034451,2024-04,6.315,6.492,Background / auto-play usage,0.0
+C035951,2024-04,3.449,3.642,Background / auto-play usage,0.0
+C038826,2024-04,13.059,13.684,Background / auto-play usage,0.0
+C039329,2024-04,5.182,5.326,Background / auto-play usage,0.0
+C043786,2024-04,1.274,1.769,VAS deduction,166.0
+C044471,2024-04,10.57,10.638,Background / auto-play usage,0.0
+C045892,2024-04,4.348,6.737,Bundle auto-renewal,801.0
+C047600,2024-04,3.566,4.83,Bundle auto-renewal,424.0
+C055084,2024-04,5.514,7.755,Bundle auto-renewal,752.0
+C067428,2024-04,0.2,0.274,VAS deduction,25.0
+C073589,2024-04,6.194,6.504,Background / auto-play usage,0.0
+C076891,2024-04,1.071,1.108,Background / auto-play usage,0.0
+C076892,2024-04,15.509,15.859,Background / auto-play usage,0.0
+C077408,2024-04,0.964,1.186,Bundle auto-renewal,75.0
+C002997,2024-05,16.45,28.661,VAS deduction,4119.0
+C003398,2024-05,2.052,2.132,Background / auto-play usage,0.0
+C006155,2024-05,2.876,4.418,Bundle auto-renewal,520.0
+C006571,2024-05,5.623,5.716,Background / auto-play usage,0.0
+C008018,2024-05,13.895,14.114,Background / auto-play usage,0.0
+C011459,2024-05,4.334,4.479,Background / auto-play usage,0.0
+C012936,2024-05,3.746,3.797,Background / auto-play usage,0.0
+C014098,2024-05,6.519,6.85,Background / auto-play usage,0.0
+C015172,2024-05,6.829,7.135,Background / auto-play usage,0.0
+C017375,2024-05,1.159,1.53,VAS deduction,125.0
+C022478,2024-05,4.128,4.334,Background / auto-play usage,0.0
+C027183,2024-05,2.02,2.588,Bundle auto-renewal,192.0
+C027418,2024-05,1.943,1.967,Background / auto-play usage,0.0
+C027436,2024-05,8.561,8.792,Background / auto-play usage,0.0
+C027565,2024-05,10.695,11.09,Background / auto-play usage,0.0
+C031397,2024-05,2.79,2.873,Background / auto-play usage,0.0
+C039329,2024-05,5.088,5.362,Background / auto-play usage,0.0
+C040431,2024-05,0.585,0.611,Background / auto-play usage,0.0
+C040622,2024-05,6.985,7.046,Background / auto-play usage,0.0
+C041196,2024-05,4.307,7.849,VAS deduction,1195.0
+C043678,2024-05,2.998,3.01,Background / auto-play usage,0.0
+C047115,2024-05,5.346,5.358,Background / auto-play usage,0.0
+C049428,2024-05,5.324,5.47,Background / auto-play usage,0.0
+C056278,2024-05,3.654,3.794,Background / auto-play usage,0.0
+C065265,2024-05,6.716,6.884,Background / auto-play usage,0.0
+C069836,2024-05,1.351,1.429,Background / auto-play usage,0.0
+C072139,2024-05,0.2,0.239,Rating error,13.0
+C077978,2024-05,27.363,27.488,Background / auto-play usage,0.0
+C079386,2024-05,6.026,9.205,Rating error,1072.0
+C002457,2024-06,11.791,19.878,Bundle auto-renewal,2742.0
+C004451,2024-06,0.907,0.92,Background / auto-play usage,0.0
+C004942,2024-06,2.27,2.384,Background / auto-play usage,0.0
+C006488,2024-06,1.195,1.265,Background / auto-play usage,0.0
+C008982,2024-06,2.671,2.787,Background / auto-play usage,0.0
+C009668,2024-06,7.018,8.656,Bundle auto-renewal,556.0
+C011246,2024-06,17.866,18.701,Background / auto-play usage,0.0
+C011264,2024-06,7.707,8.028,Background / auto-play usage,0.0
+C013535,2024-06,23.546,31.899,Rating error,2832.0
+C014516,2024-06,9.921,10.305,Background / auto-play usage,0.0
+C016385,2024-06,2.186,2.305,Background / auto-play usage,0.0
+C017252,2024-06,2.48,2.62,Background / auto-play usage,0.0
+C017254,2024-06,0.87,1.623,Bundle auto-renewal,255.0
+C017764,2024-06,1.201,1.217,Background / auto-play usage,0.0
+C018106,2024-06,1.412,2.517,Rating error,374.0
+C018158,2024-06,3.486,5.859,Bundle auto-renewal,805.0
+C021775,2024-06,3.678,6.567,Bundle auto-renewal,980.0
+C027051,2024-06,10.531,10.693,Background / auto-play usage,0.0
+C029517,2024-06,0.21,0.323,VAS deduction,38.0
+C031451,2024-06,17.806,18.095,Background / auto-play usage,0.0
+C049958,2024-06,4.13,7.305,Rating error,1077.0
+C055217,2024-06,4.421,6.804,Bundle auto-renewal,808.0
+C056048,2024-06,4.458,4.562,Background / auto-play usage,0.0
+C059125,2024-06,14.31,14.943,Background / auto-play usage,0.0
+C059872,2024-06,0.2,0.201,Background / auto-play usage,0.0
+C065071,2024-06,13.188,13.791,Background / auto-play usage,0.0
+C076681,2024-06,4.434,4.664,Background / auto-play usage,0.0
+C000967,2024-07,8.347,8.414,Background / auto-play usage,0.0
+C002377,2024-07,20.217,25.651,Bundle auto-renewal,1852.0
+C006630,2024-07,0.945,0.966,Background / auto-play usage,0.0
+C016537,2024-07,7.981,10.668,Rating error,916.0
+C019299,2024-07,4.547,4.56,Background / auto-play usage,0.0
+C022825,2024-07,2.586,4.73,Bundle auto-renewal,731.0
+C025576,2024-07,10.029,13.864,VAS deduction,1308.0
+C033318,2024-07,2.904,4.111,Bundle auto-renewal,411.0
+C033813,2024-07,1.916,3.401,Bundle auto-renewal,506.0
+C038948,2024-07,2.017,2.077,Background / auto-play usage,0.0
+C039803,2024-07,2.177,3.41,Bundle auto-renewal,421.0
+C041870,2024-07,11.457,11.982,Background / auto-play usage,0.0
+C048066,2024-07,1.27,1.32,Background / auto-play usage,0.0
+C048894,2024-07,5.485,7.773,Rating error,780.0
+C052742,2024-07,33.302,34.01,Background / auto-play usage,0.0
+C055164,2024-07,37.871,38.56,Background / auto-play usage,0.0
+C062220,2024-07,8.806,15.756,VAS deduction,2369.0
+C065135,2024-07,18.653,19.439,Background / auto-play usage,0.0
+C068065,2024-07,1.359,1.881,Bundle auto-renewal,178.0
+C069759,2024-07,6.259,6.608,Background / auto-play usage,0.0
+C071532,2024-07,6.729,9.896,Rating error,1080.0
+C073460,2024-07,5.756,6.096,Background / auto-play usage,0.0
+C073584,2024-07,1.773,3.052,Rating error,436.0
+C077930,2024-07,5.7,5.707,Background / auto-play usage,0.0
+C000609,2024-08,5.358,5.456,Background / auto-play usage,0.0
+C003274,2024-08,12.971,21.839,Rating error,3039.0
+C005360,2024-08,3.693,3.799,Background / auto-play usage,0.0
+C006810,2024-08,3.909,7.106,VAS deduction,1096.0
+C011299,2024-08,0.2,0.205,Background / auto-play usage,0.0
+C012547,2024-08,2.185,3.894,Bundle auto-renewal,586.0
+C015908,2024-08,4.78,7.426,Bundle auto-renewal,907.0
+C016865,2024-08,21.174,21.297,Background / auto-play usage,0.0
+C019970,2024-08,0.795,1.194,VAS deduction,137.0
+C022083,2024-08,5.0,8.377,Bundle auto-renewal,1157.0
+C022512,2024-08,3.08,5.038,VAS deduction,671.0
+C024807,2024-08,4.213,4.304,Background / auto-play usage,0.0
+C029379,2024-08,0.337,0.353,Background / auto-play usage,0.0
+C029706,2024-08,1.456,1.506,Background / auto-play usage,0.0
+C029989,2024-08,15.456,16.297,Background / auto-play usage,0.0
+C036545,2024-08,5.313,5.495,Background / auto-play usage,0.0
+C036862,2024-08,5.44,7.294,Bundle auto-renewal,635.0
+C039104,2024-08,1.434,1.509,Background / auto-play usage,0.0
+C039488,2024-08,6.617,6.634,Background / auto-play usage,0.0
+C040053,2024-08,3.204,3.285,Background / auto-play usage,0.0
+C049627,2024-08,1.711,2.244,Bundle auto-renewal,183.0
+C055868,2024-08,16.841,17.58,Background / auto-play usage,0.0
+C055937,2024-08,6.284,11.314,VAS deduction,1724.0
+C059597,2024-08,16.929,21.453,VAS deduction,1550.0
+C060458,2024-08,8.132,8.526,Background / auto-play usage,0.0
+C065994,2024-08,13.426,21.831,VAS deduction,2881.0
+C066411,2024-08,0.2,0.205,Background / auto-play usage,0.0
+C071760,2024-08,3.926,5.071,Rating error,392.0
+C076178,2024-08,16.071,26.846,Rating error,3692.0
+C009894,2024-09,12.891,22.377,Bundle auto-renewal,3268.0
+C010461,2024-09,2.402,3.574,VAS deduction,404.0
+C012651,2024-09,3.477,3.54,Background / auto-play usage,0.0
+C016052,2024-09,9.203,16.85,VAS deduction,2635.0
+C016404,2024-09,8.549,8.62,Background / auto-play usage,0.0
+C016609,2024-09,6.741,6.817,Background / auto-play usage,0.0
+C023769,2024-09,0.724,1.351,Bundle auto-renewal,216.0
+C025756,2024-09,4.005,4.215,Background / auto-play usage,0.0
+C026973,2024-09,13.612,14.104,Background / auto-play usage,0.0
+C029434,2024-09,9.772,13.818,Rating error,1394.0
+C032015,2024-09,10.178,16.169,VAS deduction,2064.0
+C035685,2024-09,7.178,7.488,Background / auto-play usage,0.0
+C037655,2024-09,0.818,0.867,Background / auto-play usage,0.0
+C038554,2024-09,1.554,1.563,Background / auto-play usage,0.0
+C039177,2024-09,0.228,0.282,VAS deduction,19.0
+C040860,2024-09,0.4,0.588,Bundle auto-renewal,65.0
+C042386,2024-09,2.951,3.116,Background / auto-play usage,0.0
+C042948,2024-09,2.07,2.177,Background / auto-play usage,0.0
+C043150,2024-09,5.907,7.077,VAS deduction,403.0
+C045747,2024-09,12.992,13.529,Background / auto-play usage,0.0
+C047832,2024-09,4.953,7.85,Rating error,998.0
+C056339,2024-09,0.2,0.209,Background / auto-play usage,0.0
+C060382,2024-09,35.68,37.027,Background / auto-play usage,0.0
+C065673,2024-09,14.741,24.126,VAS deduction,3233.0
+C068301,2024-09,0.2,0.204,Background / auto-play usage,0.0
+C071151,2024-09,6.768,6.888,Background / auto-play usage,0.0
+C074046,2024-09,8.817,9.3,Background / auto-play usage,0.0
+C077343,2024-09,3.718,3.938,Background / auto-play usage,0.0
+C077498,2024-09,1.593,2.41,VAS deduction,282.0
+C078089,2024-09,0.2,0.202,Background / auto-play usage,0.0
+C001038,2024-10,0.542,0.776,Bundle auto-renewal,81.0
+C001099,2024-10,41.191,42.308,Background / auto-play usage,0.0
+C001658,2024-10,14.417,14.501,Background / auto-play usage,0.0
+C007356,2024-10,12.528,18.295,Rating error,1998.0
+C009968,2024-10,9.073,9.438,Background / auto-play usage,0.0
+C011184,2024-10,6.028,6.214,Background / auto-play usage,0.0
+C013180,2024-10,7.661,7.96,Background / auto-play usage,0.0
+C021102,2024-10,11.966,17.65,Rating error,1969.0
+C026526,2024-10,3.869,7.043,VAS deduction,1100.0
+C036613,2024-10,3.446,4.883,Bundle auto-renewal,497.0
+C036826,2024-10,0.2,0.211,Background / auto-play usage,0.0
+C041403,2024-10,3.186,4.97,VAS deduction,618.0
+C048508,2024-10,2.885,3.055,Background / auto-play usage,0.0
+C049466,2024-10,4.737,6.474,VAS deduction,602.0
+C057355,2024-10,14.801,15.232,Background / auto-play usage,0.0
+C069462,2024-10,4.196,4.252,Background / auto-play usage,0.0
+C071110,2024-10,6.784,7.062,Background / auto-play usage,0.0
+C071870,2024-10,4.319,5.92,Bundle auto-renewal,555.0
+C072538,2024-10,2.509,2.52,Background / auto-play usage,0.0
+C076835,2024-10,5.073,5.284,Background / auto-play usage,0.0
+C079598,2024-10,1.997,2.029,Background / auto-play usage,0.0
+C012005,2024-11,5.92,7.628,Bundle auto-renewal,595.0
+C013412,2024-11,8.57,8.782,Background / auto-play usage,0.0
+C014161,2024-11,10.697,18.064,Bundle auto-renewal,2565.0
+C025990,2024-11,9.648,10.17,Background / auto-play usage,0.0
+C027167,2024-11,18.393,19.226,Background / auto-play usage,0.0
+C029545,2024-11,0.958,1.58,VAS deduction,217.0
+C030977,2024-11,6.392,6.679,Background / auto-play usage,0.0
+C042154,2024-11,1.897,1.924,Background / auto-play usage,0.0
+C046096,2024-11,0.2,0.351,Bundle auto-renewal,53.0
+C048533,2024-11,2.705,4.076,Bundle auto-renewal,477.0
+C052064,2024-11,0.2,0.207,Background / auto-play usage,0.0
+C056622,2024-11,5.156,5.448,Background / auto-play usage,0.0
+C057984,2024-11,20.102,31.31,Bundle auto-renewal,3902.0
+C058086,2024-11,4.13,4.338,Background / auto-play usage,0.0
+C073963,2024-11,14.176,14.502,Background / auto-play usage,0.0
+C074125,2024-11,4.038,4.266,Background / auto-play usage,0.0
+C002636,2024-12,5.186,6.919,VAS deduction,607.0
+C002653,2024-12,1.599,1.678,Background / auto-play usage,0.0
+C003136,2024-12,35.317,59.138,Bundle auto-renewal,8338.0
+C006535,2024-12,3.208,6.061,Bundle auto-renewal,998.0
+C008577,2024-12,3.369,3.479,Background / auto-play usage,0.0
+C010740,2024-12,1.252,1.891,Bundle auto-renewal,224.0
+C019502,2024-12,0.2,0.202,Background / auto-play usage,0.0
+C028513,2024-12,1.678,2.326,VAS deduction,227.0
+C031056,2024-12,0.2,0.316,Rating error,41.0
+C031958,2024-12,3.246,3.407,Background / auto-play usage,0.0
+C033338,2024-12,3.495,3.699,Background / auto-play usage,0.0
+C033610,2024-12,2.619,2.692,Background / auto-play usage,0.0
+C036790,2024-12,11.033,11.675,Background / auto-play usage,0.0
+C039725,2024-12,7.022,7.276,Background / auto-play usage,0.0
+C040213,2024-12,34.076,58.499,VAS deduction,8548.0
+C045973,2024-12,2.662,2.799,Background / auto-play usage,0.0
+C059862,2024-12,4.317,4.541,Background / auto-play usage,0.0
+C070985,2024-12,3.285,4.046,VAS deduction,266.0
+C071176,2024-12,3.876,5.758,Bundle auto-renewal,659.0
+C078887,2024-12,20.048,26.72,Bundle auto-renewal,2335.0
+C003934,2025-01,0.2,0.204,Background / auto-play usage,0.0
+C004887,2025-01,12.113,12.564,Background / auto-play usage,0.0
+C019228,2025-01,0.722,0.731,Background / auto-play usage,0.0
+C028047,2025-01,0.871,0.906,Background / auto-play usage,0.0
+C029709,2025-01,3.846,4.038,Background / auto-play usage,0.0
+C030449,2025-01,4.335,4.335,Background / auto-play usage,0.0
+C032416,2025-01,17.601,28.925,Bundle auto-renewal,3986.0
+C047402,2025-01,5.203,7.542,Bundle auto-renewal,823.0
+C050589,2025-01,0.409,0.752,Bundle auto-renewal,121.0
+C051524,2025-01,2.469,2.58,Background / auto-play usage,0.0
+C052887,2025-01,4.27,7.973,Bundle auto-renewal,1303.0
+C054200,2025-01,3.589,3.721,Background / auto-play usage,0.0
+C057276,2025-01,0.2,0.208,Background / auto-play usage,0.0
+C061337,2025-01,0.2,0.283,VAS deduction,29.0
+C063592,2025-01,2.169,2.987,VAS deduction,288.0
+C075704,2025-01,8.401,11.138,VAS deduction,964.0
+C003385,2025-02,0.2,0.251,Rating error,24.0
+C004107,2025-02,1.433,1.933,Bundle auto-renewal,235.0
+C004538,2025-02,0.2,0.202,Background / auto-play usage,0.0
+C005795,2025-02,4.594,8.423,Bundle auto-renewal,1799.0
+C012512,2025-02,0.353,0.373,Background / auto-play usage,0.0
+C014089,2025-02,6.651,10.802,VAS deduction,1951.0
+C018221,2025-02,15.651,27.334,VAS deduction,5491.0
+C020028,2025-02,4.803,4.981,Background / auto-play usage,0.0
+C022981,2025-02,8.234,8.7,Background / auto-play usage,0.0
+C023189,2025-02,16.594,17.215,Background / auto-play usage,0.0
+C023807,2025-02,52.183,53.689,Background / auto-play usage,0.0
+C024187,2025-02,4.763,4.79,Background / auto-play usage,0.0
+C025414,2025-02,8.075,8.515,Background / auto-play usage,0.0
+C030825,2025-02,7.987,8.128,Background / auto-play usage,0.0
+C032309,2025-02,1.59,1.669,Background / auto-play usage,0.0
+C033343,2025-02,10.731,11.349,Background / auto-play usage,0.0
+C035044,2025-02,1.097,1.109,Background / auto-play usage,0.0
+C035252,2025-02,1.628,1.632,Background / auto-play usage,0.0
+C037401,2025-02,0.625,0.661,Background / auto-play usage,0.0
+C041184,2025-02,3.923,4.139,Background / auto-play usage,0.0
+C051155,2025-02,9.579,17.473,Bundle auto-renewal,3710.0
+C051850,2025-02,7.146,7.49,Background / auto-play usage,0.0
+C056443,2025-02,1.18,1.232,Background / auto-play usage,0.0
+C059262,2025-02,7.104,11.516,VAS deduction,2074.0
+C059423,2025-02,3.078,4.323,Rating error,585.0
+C062185,2025-02,4.527,4.549,Background / auto-play usage,0.0
+C063569,2025-02,2.163,2.213,Background / auto-play usage,0.0
+C067401,2025-02,3.573,4.56,Bundle auto-renewal,464.0
+C068279,2025-02,6.065,6.421,Background / auto-play usage,0.0
+C068844,2025-02,11.216,11.722,Background / auto-play usage,0.0
+C000341,2025-03,5.623,5.67,Background / auto-play usage,0.0
+C001433,2025-03,5.267,7.86,Bundle auto-renewal,1180.0
+C004132,2025-03,5.733,10.852,Rating error,2329.0
+C008611,2025-03,6.448,6.66,Background / auto-play usage,0.0
+C018901,2025-03,8.728,8.977,Background / auto-play usage,0.0
+C019706,2025-03,1.557,2.282,Bundle auto-renewal,330.0
+C019831,2025-03,9.728,14.288,Bundle auto-renewal,2075.0
+C022470,2025-03,3.515,4.313,Rating error,363.0
+C024266,2025-03,28.341,46.452,Rating error,8240.0
+C028507,2025-03,2.631,3.223,VAS deduction,269.0
+C030674,2025-03,6.824,6.917,Background / auto-play usage,0.0
+C031414,2025-03,5.438,5.613,Background / auto-play usage,0.0
+C036258,2025-03,3.879,3.935,Background / auto-play usage,0.0
+C037446,2025-03,12.109,17.538,Rating error,2471.0
+C040965,2025-03,1.123,1.124,Background / auto-play usage,0.0
+C044127,2025-03,10.684,19.235,Bundle auto-renewal,3891.0
+C047457,2025-03,4.741,5.67,Bundle auto-renewal,423.0
+C049165,2025-03,1.153,1.156,Background / auto-play usage,0.0
+C050997,2025-03,4.415,6.273,VAS deduction,845.0
+C052815,2025-03,6.274,9.252,VAS deduction,1355.0
+C056449,2025-03,2.843,5.096,VAS deduction,1025.0
+C058424,2025-03,3.76,3.912,Background / auto-play usage,0.0
+C062729,2025-03,1.002,1.031,Background / auto-play usage,0.0
+C063007,2025-03,1.402,1.415,Background / auto-play usage,0.0
+C064286,2025-03,7.15,7.319,Background / auto-play usage,0.0
+C064630,2025-03,3.614,4.61,Bundle auto-renewal,453.0
+C066365,2025-03,3.927,3.947,Background / auto-play usage,0.0
+C068553,2025-03,0.2,0.284,Bundle auto-renewal,38.0
+C071293,2025-03,5.354,7.854,VAS deduction,1138.0
+C071526,2025-03,0.2,0.203,Background / auto-play usage,0.0
+C072096,2025-03,4.947,5.178,Background / auto-play usage,0.0
+C075500,2025-03,10.741,17.396,Rating error,3028.0
+C077055,2025-03,0.294,0.305,Background / auto-play usage,0.0
+C000594,2025-04,5.881,6.189,Background / auto-play usage,0.0
+C002139,2025-04,4.727,7.871,Rating error,1425.0
+C003445,2025-04,2.016,2.109,Background / auto-play usage,0.0
+C004188,2025-04,7.25,7.273,Background / auto-play usage,0.0
+C006854,2025-04,3.911,7.405,VAS deduction,1584.0
+C009419,2025-04,10.293,10.52,Background / auto-play usage,0.0
+C012074,2025-04,1.462,1.539,Background / auto-play usage,0.0
+C015596,2025-04,19.713,20.775,Background / auto-play usage,0.0
+C018520,2025-04,4.319,4.387,Background / auto-play usage,0.0
+C018960,2025-04,6.18,10.734,Bundle auto-renewal,2064.0
+C019403,2025-04,2.902,2.96,Background / auto-play usage,0.0
+C020158,2025-04,3.029,3.07,Background / auto-play usage,0.0
+C021754,2025-04,2.789,2.907,Background / auto-play usage,0.0
+C021808,2025-04,10.454,10.818,Background / auto-play usage,0.0
+C021904,2025-04,1.735,1.755,Background / auto-play usage,0.0
+C024480,2025-04,3.868,3.969,Background / auto-play usage,0.0
+C031603,2025-04,0.2,0.205,Background / auto-play usage,0.0
+C032737,2025-04,1.617,1.659,Background / auto-play usage,0.0
+C034928,2025-04,0.2,0.205,Background / auto-play usage,0.0
+C035994,2025-04,4.706,7.072,VAS deduction,1072.0
+C041567,2025-04,6.664,6.974,Background / auto-play usage,0.0
+C050457,2025-04,1.013,1.42,VAS deduction,185.0
+C061020,2025-04,8.15,10.322,Rating error,984.0
+C062312,2025-04,7.507,7.639,Background / auto-play usage,0.0
+C063734,2025-04,0.286,0.519,Rating error,106.0
+C066301,2025-04,5.364,5.587,Background / auto-play usage,0.0
+C066776,2025-04,24.428,25.244,Background / auto-play usage,0.0
+C068454,2025-04,2.236,2.255,Background / auto-play usage,0.0
+C070791,2025-04,15.027,15.731,Background / auto-play usage,0.0
+C071337,2025-04,13.413,13.935,Background / auto-play usage,0.0
+C074056,2025-04,10.414,10.554,Background / auto-play usage,0.0
+C077314,2025-04,5.832,6.073,Background / auto-play usage,0.0
+C005327,2025-05,6.512,6.67,Background / auto-play usage,0.0
+C005464,2025-05,19.227,30.716,VAS deduction,5190.0
+C007107,2025-05,3.034,3.76,Rating error,328.0
+C008245,2025-05,39.512,64.906,VAS deduction,11471.0
+C008285,2025-05,5.277,8.815,Rating error,1598.0
+C009418,2025-05,9.132,9.579,Background / auto-play usage,0.0
+C010773,2025-05,2.854,4.937,VAS deduction,941.0
+C016643,2025-05,12.609,13.275,Background / auto-play usage,0.0
+C018533,2025-05,10.396,10.438,Background / auto-play usage,0.0
+C018814,2025-05,10.625,10.951,Background / auto-play usage,0.0
+C023065,2025-05,6.667,6.911,Background / auto-play usage,0.0
+C023636,2025-05,33.163,34.156,Background / auto-play usage,0.0
+C026904,2025-05,3.569,5.405,Bundle auto-renewal,829.0
+C028787,2025-05,7.567,13.148,VAS deduction,2521.0
+C032041,2025-05,6.614,6.835,Background / auto-play usage,0.0
+C033724,2025-05,9.782,10.021,Background / auto-play usage,0.0
+C033767,2025-05,11.363,11.569,Background / auto-play usage,0.0
+C035889,2025-05,3.652,4.619,Bundle auto-renewal,437.0
+C040915,2025-05,1.402,2.611,Bundle auto-renewal,546.0
+C048600,2025-05,3.082,3.173,Background / auto-play usage,0.0
+C048794,2025-05,2.576,2.59,Background / auto-play usage,0.0
+C050840,2025-05,3.03,3.175,Background / auto-play usage,0.0
+C054703,2025-05,8.047,8.371,Background / auto-play usage,0.0
+C056708,2025-05,8.765,8.841,Background / auto-play usage,0.0
+C064875,2025-05,5.094,8.938,Bundle auto-renewal,1737.0
+C066172,2025-05,6.316,7.51,Bundle auto-renewal,539.0
+C067785,2025-05,4.202,7.435,Rating error,1460.0
+C069654,2025-05,1.361,1.439,Background / auto-play usage,0.0
+C069824,2025-05,26.737,26.802,Background / auto-play usage,0.0
+C073363,2025-05,3.43,5.232,VAS deduction,814.0
+C077419,2025-05,6.076,10.753,Bundle auto-renewal,2113.0
+C079831,2025-05,9.052,16.076,Bundle auto-renewal,3173.0
+C002308,2025-06,8.308,8.77,Background / auto-play usage,0.0
+C005779,2025-06,2.269,3.151,VAS deduction,397.0
+C012766,2025-06,3.46,6.331,Bundle auto-renewal,1292.0
+C013660,2025-06,35.096,64.385,Bundle auto-renewal,13180.0
+C015355,2025-06,16.79,28.259,VAS deduction,5161.0
+C015632,2025-06,2.967,4.772,Bundle auto-renewal,812.0
+C016932,2025-06,15.222,15.303,Background / auto-play usage,0.0
+C018661,2025-06,14.723,15.519,Background / auto-play usage,0.0
+C019272,2025-06,16.973,17.774,Background / auto-play usage,0.0
+C023244,2025-06,3.809,7.186,Bundle auto-renewal,1520.0
+C024761,2025-06,9.444,14.781,VAS deduction,2402.0
+C035736,2025-06,5.986,6.055,Background / auto-play usage,0.0
+C043057,2025-06,3.065,3.084,Background / auto-play usage,0.0
+C043380,2025-06,4.389,4.576,Background / auto-play usage,0.0
+C044571,2025-06,3.472,4.744,VAS deduction,573.0
+C044680,2025-06,1.621,1.67,Background / auto-play usage,0.0
+C045170,2025-06,11.201,15.679,Rating error,2015.0
+C045616,2025-06,1.741,1.824,Background / auto-play usage,0.0
+C055887,2025-06,12.066,12.746,Background / auto-play usage,0.0
+C057158,2025-06,6.326,6.566,Background / auto-play usage,0.0
+C057340,2025-06,19.456,19.903,Background / auto-play usage,0.0
+C057648,2025-06,2.256,2.316,Background / auto-play usage,0.0
+C061846,2025-06,2.103,2.17,Background / auto-play usage,0.0
+C065217,2025-06,1.834,1.911,Background / auto-play usage,0.0
+C068958,2025-06,1.396,2.48,Rating error,488.0
+C070032,2025-06,3.832,3.99,Background / auto-play usage,0.0
+C071599,2025-06,5.938,6.113,Background / auto-play usage,0.0
+C072987,2025-06,5.822,5.956,Background / auto-play usage,0.0
+C073188,2025-06,1.134,1.509,Bundle auto-renewal,169.0
+C000850,2025-07,4.971,5.083,Background / auto-play usage,0.0
+C002728,2025-07,3.003,3.008,Background / auto-play usage,0.0
+C006787,2025-07,4.485,4.487,Background / auto-play usage,0.0
+C007211,2025-07,3.89,3.933,Background / auto-play usage,0.0
+C008569,2025-07,14.381,15.158,Background / auto-play usage,0.0
+C008901,2025-07,3.243,3.258,Background / auto-play usage,0.0
+C011974,2025-07,34.355,34.575,Background / auto-play usage,0.0
+C012749,2025-07,3.739,6.09,Bundle auto-renewal,1054.0
+C013676,2025-07,3.606,4.427,Bundle auto-renewal,368.0
+C018106,2025-07,1.95,2.027,Background / auto-play usage,0.0
+C018688,2025-07,1.869,1.965,Background / auto-play usage,0.0
+C019129,2025-07,3.787,4.013,Background / auto-play usage,0.0
+C019956,2025-07,24.858,24.898,Background / auto-play usage,0.0
+C020751,2025-07,42.795,44.069,Background / auto-play usage,0.0
+C024208,2025-07,6.78,8.174,Bundle auto-renewal,625.0
+C025914,2025-07,5.952,10.471,Bundle auto-renewal,2026.0
+C028631,2025-07,13.787,14.239,Background / auto-play usage,0.0
+C029657,2025-07,0.2,0.209,Background / auto-play usage,0.0
+C034200,2025-07,4.184,7.409,VAS deduction,1446.0
+C034692,2025-07,1.852,3.477,Bundle auto-renewal,729.0
+C036837,2025-07,4.614,4.888,Background / auto-play usage,0.0
+C037634,2025-07,2.613,2.731,Background / auto-play usage,0.0
+C037864,2025-07,4.834,5.097,Background / auto-play usage,0.0
+C039440,2025-07,2.118,2.229,Background / auto-play usage,0.0
+C039676,2025-07,0.2,0.205,Background / auto-play usage,0.0
+C044424,2025-07,4.805,8.92,VAS deduction,1844.0
+C045482,2025-07,2.951,5.475,Bundle auto-renewal,1132.0
+C046265,2025-07,11.296,11.311,Background / auto-play usage,0.0
+C046311,2025-07,16.831,17.091,Background / auto-play usage,0.0
+C048992,2025-07,1.802,1.827,Background / auto-play usage,0.0
+C050122,2025-07,0.837,1.172,Bundle auto-renewal,150.0
+C054008,2025-07,10.799,15.096,Bundle auto-renewal,1926.0
+C054360,2025-07,2.715,2.831,Background / auto-play usage,0.0
+C055069,2025-07,9.022,9.306,Background / auto-play usage,0.0
+C055181,2025-07,1.777,1.796,Background / auto-play usage,0.0
+C056485,2025-07,2.723,4.249,Rating error,684.0
+C057954,2025-07,3.925,6.307,Rating error,1068.0
+C061373,2025-07,5.885,7.176,Bundle auto-renewal,579.0
+C067304,2025-07,22.633,23.772,Background / auto-play usage,0.0
+C069670,2025-07,3.631,6.228,VAS deduction,1164.0
+C070252,2025-07,12.817,19.185,Rating error,2855.0
+C076297,2025-07,2.864,2.981,Background / auto-play usage,0.0
+C002946,2025-08,14.608,15.038,Background / auto-play usage,0.0
+C003309,2025-08,28.821,50.845,VAS deduction,9838.0
+C013233,2025-08,30.019,52.328,VAS deduction,9965.0
+C013570,2025-08,3.903,5.85,Bundle auto-renewal,869.0
+C014048,2025-08,31.332,48.615,Rating error,7720.0
+C016461,2025-08,2.461,3.978,Bundle auto-renewal,678.0
+C016637,2025-08,7.834,8.006,Background / auto-play usage,0.0
+C023282,2025-08,28.47,29.808,Background / auto-play usage,0.0
+C026777,2025-08,4.96,8.278,Rating error,1482.0
+C028601,2025-08,8.234,8.429,Background / auto-play usage,0.0
+C030429,2025-08,2.502,3.432,Bundle auto-renewal,416.0
+C032608,2025-08,1.917,1.979,Background / auto-play usage,0.0
+C035667,2025-08,8.959,9.261,Background / auto-play usage,0.0
+C036045,2025-08,8.893,9.112,Background / auto-play usage,0.0
+C037279,2025-08,4.088,4.249,Background / auto-play usage,0.0
+C037571,2025-08,4.351,4.404,Background / auto-play usage,0.0
+C038930,2025-08,2.653,3.345,Bundle auto-renewal,309.0
+C039508,2025-08,0.2,0.266,Rating error,29.0
+C042711,2025-08,3.756,6.401,Bundle auto-renewal,1182.0
+C043310,2025-08,4.668,4.674,Background / auto-play usage,0.0
+C044573,2025-08,2.507,3.634,Rating error,503.0
+C045053,2025-08,36.408,37.084,Background / auto-play usage,0.0
+C045599,2025-08,13.367,21.13,Bundle auto-renewal,3468.0
+C046622,2025-08,24.391,25.286,Background / auto-play usage,0.0
+C047703,2025-08,2.202,2.31,Background / auto-play usage,0.0
+C048178,2025-08,5.662,5.882,Background / auto-play usage,0.0
+C048759,2025-08,3.33,3.499,Background / auto-play usage,0.0
+C052992,2025-08,3.912,7.248,VAS deduction,1490.0
+C055581,2025-08,3.944,4.141,Background / auto-play usage,0.0
+C058294,2025-08,0.2,0.266,Bundle auto-renewal,30.0
+C064146,2025-08,10.577,10.876,Background / auto-play usage,0.0
+C066381,2025-08,2.891,2.986,Background / auto-play usage,0.0
+C067582,2025-08,1.592,1.616,Background / auto-play usage,0.0
+C071080,2025-08,11.519,12.012,Background / auto-play usage,0.0
+C074246,2025-08,2.029,2.101,Background / auto-play usage,0.0
+C075507,2025-08,32.146,33.61,Background / auto-play usage,0.0
+C076395,2025-08,0.2,0.277,VAS deduction,34.0
+C077559,2025-08,9.23,9.701,Background / auto-play usage,0.0
+C002414,2025-09,1.35,1.396,Background / auto-play usage,0.0
+C003409,2025-09,6.613,6.954,Background / auto-play usage,0.0
+C011300,2025-09,2.996,3.066,Background / auto-play usage,0.0
+C014116,2025-09,1.264,1.638,VAS deduction,167.0
+C016115,2025-09,2.207,3.01,Bundle auto-renewal,357.0
+C018492,2025-09,8.576,9.048,Background / auto-play usage,0.0
+C031860,2025-09,1.719,1.765,Background / auto-play usage,0.0
+C032400,2025-09,19.344,19.531,Background / auto-play usage,0.0
+C036510,2025-09,0.492,0.515,Background / auto-play usage,0.0
+C038361,2025-09,16.516,17.02,Background / auto-play usage,0.0
+C040027,2025-09,8.348,8.436,Background / auto-play usage,0.0
+C045051,2025-09,0.2,0.207,Background / auto-play usage,0.0
+C052902,2025-09,10.145,10.344,Background / auto-play usage,0.0
+C056152,2025-09,0.968,0.969,Background / auto-play usage,0.0
+C057518,2025-09,15.093,23.554,VAS deduction,3765.0
+C059603,2025-09,12.297,12.572,Background / auto-play usage,0.0
+C060040,2025-09,2.245,2.301,Background / auto-play usage,0.0
+C061561,2025-09,11.42,20.056,VAS deduction,3843.0
+C061725,2025-09,2.37,2.39,Background / auto-play usage,0.0
+C064553,2025-09,11.134,18.725,Bundle auto-renewal,3378.0
+C067593,2025-09,5.262,5.367,Background / auto-play usage,0.0
+C068443,2025-09,11.598,12.273,Background / auto-play usage,0.0
+C077606,2025-09,6.227,6.493,Background / auto-play usage,0.0
+C079066,2025-09,1.382,1.448,Background / auto-play usage,0.0
+C079173,2025-09,1.978,1.98,Background / auto-play usage,0.0
+C003361,2025-10,7.402,7.743,Background / auto-play usage,0.0
+C003512,2025-10,6.227,10.651,Bundle auto-renewal,1961.0
+C005834,2025-10,7.789,13.851,Bundle auto-renewal,2688.0
+C006214,2025-10,14.917,19.855,VAS deduction,2189.0
+C008184,2025-10,1.886,1.968,Background / auto-play usage,0.0
+C017172,2025-10,8.287,13.776,Bundle auto-renewal,2433.0
+C021240,2025-10,14.695,24.105,VAS deduction,4171.0
+C021417,2025-10,17.027,32.035,Bundle auto-renewal,6653.0
+C030328,2025-10,15.162,15.249,Background / auto-play usage,0.0
+C035249,2025-10,35.198,56.013,VAS deduction,9227.0
+C036861,2025-10,2.189,2.273,Background / auto-play usage,0.0
+C037722,2025-10,3.825,4.029,Background / auto-play usage,0.0
+C040836,2025-10,15.786,20.292,VAS deduction,1997.0
+C047562,2025-10,5.509,8.927,Bundle auto-renewal,1515.0
+C054220,2025-10,7.974,8.331,Background / auto-play usage,0.0
+C054945,2025-10,11.175,11.372,Background / auto-play usage,0.0
+C055999,2025-10,7.105,13.278,Bundle auto-renewal,2736.0
+C058471,2025-10,6.08,6.435,Background / auto-play usage,0.0
+C060392,2025-10,2.765,2.811,Background / auto-play usage,0.0
+C061937,2025-10,9.999,10.229,Background / auto-play usage,0.0
+C062215,2025-10,6.981,7.354,Background / auto-play usage,0.0
+C063022,2025-10,16.205,16.59,Background / auto-play usage,0.0
+C064204,2025-10,2.645,2.655,Background / auto-play usage,0.0
+C064250,2025-10,1.979,1.998,Background / auto-play usage,0.0
+C067084,2025-10,4.375,6.845,Bundle auto-renewal,1095.0
+C067154,2025-10,3.219,3.257,Background / auto-play usage,0.0
+C069143,2025-10,2.701,2.755,Background / auto-play usage,0.0
+C071078,2025-10,3.217,5.756,VAS deduction,1125.0
+C072567,2025-10,5.784,5.92,Background / auto-play usage,0.0
+C074773,2025-10,38.444,38.587,Background / auto-play usage,0.0
+C076774,2025-10,8.85,13.694,VAS deduction,2147.0
+C004564,2025-11,11.502,12.075,Background / auto-play usage,0.0
+C009595,2025-11,29.206,30.14,Background / auto-play usage,0.0
+C017717,2025-11,2.122,2.624,VAS deduction,222.0
+C020921,2025-11,2.114,3.687,VAS deduction,695.0
+C028498,2025-11,13.021,19.153,VAS deduction,2708.0
+C033372,2025-11,14.531,14.61,Background / auto-play usage,0.0
+C036098,2025-11,16.41,26.51,VAS deduction,4461.0
+C039451,2025-11,10.559,17.413,Rating error,3027.0
+C041177,2025-11,6.875,7.238,Background / auto-play usage,0.0
+C041620,2025-11,13.564,13.778,Background / auto-play usage,0.0
+C044751,2025-11,0.2,0.209,Background / auto-play usage,0.0
+C045255,2025-11,12.774,22.172,Bundle auto-renewal,4151.0
+C048588,2025-11,59.255,60.729,Background / auto-play usage,0.0
+C054592,2025-11,16.662,17.32,Background / auto-play usage,0.0
+C061224,2025-11,4.872,6.687,Bundle auto-renewal,802.0
+C061786,2025-11,8.708,16.393,Bundle auto-renewal,3394.0
+C063381,2025-11,2.826,2.879,Background / auto-play usage,0.0
+C063472,2025-11,5.569,9.885,VAS deduction,1906.0
+C067854,2025-11,0.833,0.841,Background / auto-play usage,0.0
+C069326,2025-11,16.982,17.47,Background / auto-play usage,0.0
+C074384,2025-11,2.612,2.746,Background / auto-play usage,0.0
+C075086,2025-11,36.481,56.593,VAS deduction,8884.0
+C075808,2025-11,1.033,1.086,Background / auto-play usage,0.0
+C075905,2025-11,57.26,57.517,Background / auto-play usage,0.0
+C076026,2025-11,40.487,42.187,Background / auto-play usage,0.0
+C077622,2025-11,2.533,2.664,Background / auto-play usage,0.0
+C078977,2025-11,7.978,8.346,Background / auto-play usage,0.0
+C079041,2025-11,2.721,4.519,Bundle auto-renewal,794.0
+C079851,2025-11,25.914,39.513,Bundle auto-renewal,6007.0
+C016094,2025-12,6.711,12.01,Bundle auto-renewal,2332.0
+C017907,2025-12,5.491,5.805,Background / auto-play usage,0.0
+C019818,2025-12,0.2,0.299,Rating error,43.0
+C020426,2025-12,10.433,10.723,Background / auto-play usage,0.0
+C022249,2025-12,2.061,2.093,Background / auto-play usage,0.0
+C027908,2025-12,14.616,14.956,Background / auto-play usage,0.0
+C034936,2025-12,15.727,16.59,Background / auto-play usage,0.0
+C041746,2025-12,6.805,9.937,Rating error,1378.0
+C044182,2025-12,12.235,15.862,VAS deduction,1596.0
+C044766,2025-12,1.865,1.877,Background / auto-play usage,0.0
+C049246,2025-12,12.405,22.837,Rating error,4590.0
+C054561,2025-12,35.767,62.476,Rating error,11752.0
+C054766,2025-12,19.085,34.447,Rating error,6759.0
+C056411,2025-12,0.2,0.309,Bundle auto-renewal,48.0
+C056515,2025-12,3.142,3.223,Background / auto-play usage,0.0
+C057147,2025-12,48.367,81.618,Bundle auto-renewal,14630.0
+C060703,2025-12,2.286,2.341,Background / auto-play usage,0.0
+C064163,2025-12,0.2,0.314,Bundle auto-renewal,50.0
+C065301,2025-12,16.485,25.736,Rating error,4071.0
+C065543,2025-12,3.515,4.581,Bundle auto-renewal,469.0
+C065848,2025-12,3.008,4.26,Bundle auto-renewal,551.0
+C067267,2025-12,11.309,11.366,Background / auto-play usage,0.0
+C068541,2025-12,8.458,8.662,Background / auto-play usage,0.0
+C069804,2025-12,0.624,0.653,Background / auto-play usage,0.0
+C072077,2025-12,3.725,6.974,Bundle auto-renewal,1430.0
+C076894,2025-12,10.248,16.811,Bundle auto-renewal,2888.0
+C077056,2025-12,2.717,2.873,Background / auto-play usage,0.0
+C077758,2025-12,2.434,3.213,Rating error,343.0
+C002586,2026-01,4.248,6.535,Bundle auto-renewal,1009.0
+C003537,2026-01,2.294,3.073,Bundle auto-renewal,344.0
+C013964,2026-01,1.044,1.604,Bundle auto-renewal,247.0
+C015702,2026-01,3.3,3.387,Background / auto-play usage,0.0
+C017533,2026-01,5.44,5.746,Background / auto-play usage,0.0
+C018082,2026-01,0.997,1.033,Background / auto-play usage,0.0
+C018195,2026-01,4.258,4.493,Background / auto-play usage,0.0
+C018973,2026-01,14.372,14.452,Background / auto-play usage,0.0
+C026559,2026-01,20.731,20.987,Background / auto-play usage,0.0
+C026567,2026-01,6.087,6.451,Background / auto-play usage,0.0
+C036799,2026-01,6.408,8.638,VAS deduction,984.0
+C036803,2026-01,8.814,14.577,Bundle auto-renewal,2542.0
+C037243,2026-01,30.702,30.768,Background / auto-play usage,0.0
+C038958,2026-01,11.256,20.926,VAS deduction,4266.0
+C039158,2026-01,2.62,2.688,Background / auto-play usage,0.0
+C043519,2026-01,2.233,3.849,Bundle auto-renewal,713.0
+C048350,2026-01,3.502,4.2,Bundle auto-renewal,308.0
+C054997,2026-01,6.831,7.082,Background / auto-play usage,0.0
+C056489,2026-01,11.056,13.29,Bundle auto-renewal,986.0
+C057219,2026-01,34.731,59.168,Bundle auto-renewal,10782.0
+C057275,2026-01,4.8,4.847,Background / auto-play usage,0.0
+C063458,2026-01,1.939,1.965,Background / auto-play usage,0.0
+C064759,2026-01,1.682,1.688,Background / auto-play usage,0.0
+C067026,2026-01,4.702,8.571,Bundle auto-renewal,1707.0
+C067243,2026-01,1.734,1.8,Background / auto-play usage,0.0
+C073307,2026-01,3.235,3.269,Background / auto-play usage,0.0
+C076402,2026-01,1.734,1.821,Background / auto-play usage,0.0
+C077687,2026-01,0.2,0.203,Background / auto-play usage,0.0
+C079087,2026-01,21.917,33.643,Bundle auto-renewal,5174.0
+C001400,2026-02,8.343,15.488,Bundle auto-renewal,3162.0
+C002961,2026-02,0.836,0.858,Background / auto-play usage,0.0
+C006604,2026-02,11.381,21.577,Bundle auto-renewal,4512.0
+C011174,2026-02,0.2,0.293,VAS deduction,41.0
+C011555,2026-02,7.528,7.737,Background / auto-play usage,0.0
+C012265,2026-02,4.354,7.718,VAS deduction,1488.0
+C012271,2026-02,12.359,14.737,VAS deduction,1052.0
+C014238,2026-02,5.726,7.307,VAS deduction,700.0
+C015392,2026-02,3.74,3.899,Background / auto-play usage,0.0
+C015578,2026-02,9.687,9.877,Background / auto-play usage,0.0
+C016003,2026-02,5.026,5.124,Background / auto-play usage,0.0
+C017092,2026-02,0.2,0.207,Background / auto-play usage,0.0
+C017734,2026-02,3.032,3.181,Background / auto-play usage,0.0
+C019923,2026-02,10.721,16.363,Bundle auto-renewal,2496.0
+C022386,2026-02,7.298,7.371,Background / auto-play usage,0.0
+C023532,2026-02,1.439,1.501,Background / auto-play usage,0.0
+C023678,2026-02,0.804,1.328,Bundle auto-renewal,232.0
+C031892,2026-02,6.743,6.964,Background / auto-play usage,0.0
+C041215,2026-02,2.824,2.872,Background / auto-play usage,0.0
+C044968,2026-02,1.147,1.995,Bundle auto-renewal,375.0
+C046701,2026-02,4.471,4.609,Background / auto-play usage,0.0
+C047498,2026-02,2.419,3.172,VAS deduction,333.0
+C047989,2026-02,14.289,18.385,Bundle auto-renewal,1813.0
+C048588,2026-02,29.439,30.722,Background / auto-play usage,0.0
+C048638,2026-02,8.723,8.882,Background / auto-play usage,0.0
+C050255,2026-02,10.659,11.039,Background / auto-play usage,0.0
+C050466,2026-02,7.079,7.321,Background / auto-play usage,0.0
+C051120,2026-02,3.797,6.28,VAS deduction,1099.0
+C064739,2026-02,9.224,17.127,Bundle auto-renewal,3497.0
+C065764,2026-02,12.011,12.128,Background / auto-play usage,0.0
+C069326,2026-02,19.068,26.323,Bundle auto-renewal,3210.0
+C071280,2026-02,2.328,2.346,Background / auto-play usage,0.0
+C073059,2026-02,19.821,20.613,Background / auto-play usage,0.0
+C074019,2026-02,2.928,4.721,Bundle auto-renewal,793.0
+C079647,2026-02,30.36,31.886,Background / auto-play usage,0.0
+C001299,2026-03,7.22,7.432,Background / auto-play usage,0.0
+C002185,2026-03,5.848,7.721,VAS deduction,831.0
+C002807,2026-03,1.549,2.754,VAS deduction,535.0
+C004091,2026-03,13.392,13.866,Background / auto-play usage,0.0
+C005903,2026-03,6.811,7.146,Background / auto-play usage,0.0
+C009951,2026-03,6.246,9.983,Rating error,1659.0
+C010451,2026-03,0.2,0.264,VAS deduction,28.0
+C011740,2026-03,12.894,13.136,Background / auto-play usage,0.0
+C015135,2026-03,0.2,0.205,Background / auto-play usage,0.0
+C016901,2026-03,6.299,6.404,Background / auto-play usage,0.0
+C019159,2026-03,4.702,7.962,VAS deduction,1447.0
+C022132,2026-03,6.899,7.152,Background / auto-play usage,0.0
+C022546,2026-03,3.889,3.946,Background / auto-play usage,0.0
+C023075,2026-03,4.54,4.785,Background / auto-play usage,0.0
+C026416,2026-03,60.245,76.407,Bundle auto-renewal,7173.0
+C027421,2026-03,1.604,2.345,VAS deduction,329.0
+C029755,2026-03,16.802,25.816,Bundle auto-renewal,4000.0
+C029924,2026-03,12.386,14.855,Bundle auto-renewal,1096.0
+C035685,2026-03,7.796,14.509,VAS deduction,2979.0
+C036916,2026-03,18.44,19.057,Background / auto-play usage,0.0
+C039479,2026-03,10.53,10.746,Background / auto-play usage,0.0
+C042555,2026-03,6.212,6.525,Background / auto-play usage,0.0
+C043183,2026-03,0.676,0.693,Background / auto-play usage,0.0
+C043185,2026-03,0.2,0.298,Bundle auto-renewal,43.0
+C045783,2026-03,9.848,9.982,Background / auto-play usage,0.0
+C046593,2026-03,6.525,9.637,Rating error,1381.0
+C047978,2026-03,6.781,7.097,Background / auto-play usage,0.0
+C053985,2026-03,7.364,13.062,VAS deduction,2529.0
+C056842,2026-03,3.652,6.418,Bundle auto-renewal,1227.0
+C057534,2026-03,9.131,9.576,Background / auto-play usage,0.0
+C061657,2026-03,12.784,12.829,Background / auto-play usage,0.0
+C062905,2026-03,3.131,4.665,VAS deduction,681.0
+C063733,2026-03,0.2,0.211,Background / auto-play usage,0.0
+C064195,2026-03,2.518,4.42,Rating error,844.0
+C065021,2026-03,3.21,3.33,Background / auto-play usage,0.0
+C068459,2026-03,12.682,19.972,Rating error,3236.0
+C069880,2026-03,17.958,18.125,Background / auto-play usage,0.0
+C000089,2026-04,4.108,5.141,VAS deduction,460.0
+C002708,2026-04,5.3,5.533,Background / auto-play usage,0.0
+C003790,2026-04,2.139,2.177,Background / auto-play usage,0.0
+C008089,2026-04,46.705,78.403,VAS deduction,14105.0
+C010163,2026-04,10.953,11.043,Background / auto-play usage,0.0
+C015070,2026-04,2.337,3.254,Bundle auto-renewal,408.0
+C016040,2026-04,8.45,10.757,VAS deduction,1027.0
+C022421,2026-04,11.672,12.009,Background / auto-play usage,0.0
+C023076,2026-04,2.629,3.669,Rating error,463.0
+C023970,2026-04,6.563,6.773,Background / auto-play usage,0.0
+C024981,2026-04,1.574,1.657,Background / auto-play usage,0.0
+C025202,2026-04,6.417,8.934,Bundle auto-renewal,1120.0
+C027271,2026-04,4.298,4.337,Background / auto-play usage,0.0
+C028527,2026-04,12.954,13.055,Background / auto-play usage,0.0
+C030985,2026-04,3.112,3.244,Background / auto-play usage,0.0
+C033980,2026-04,1.959,2.013,Background / auto-play usage,0.0
+C035451,2026-04,2.365,2.399,Background / auto-play usage,0.0
+C035777,2026-04,2.43,2.492,Background / auto-play usage,0.0
+C037769,2026-04,5.311,5.543,Background / auto-play usage,0.0
+C038521,2026-04,10.775,10.827,Background / auto-play usage,0.0
+C040452,2026-04,11.534,11.574,Background / auto-play usage,0.0
+C040676,2026-04,35.41,57.093,Bundle auto-renewal,9649.0
+C041028,2026-04,1.512,1.533,Background / auto-play usage,0.0
+C046649,2026-04,3.129,3.249,Background / auto-play usage,0.0
+C052982,2026-04,0.779,0.793,Background / auto-play usage,0.0
+C056723,2026-04,9.033,9.146,Background / auto-play usage,0.0
+C061308,2026-04,48.234,84.424,VAS deduction,16104.0
+C064105,2026-04,8.135,9.712,VAS deduction,701.0
+C064132,2026-04,0.2,0.206,Background / auto-play usage,0.0
+C068134,2026-04,0.2,0.283,Rating error,37.0
+C072928,2026-04,5.856,6.181,Background / auto-play usage,0.0
+C076889,2026-04,1.261,1.275,Background / auto-play usage,0.0
+C078430,2026-04,2.233,3.067,Bundle auto-renewal,371.0
+C000262,2026-05,12.772,12.874,Background / auto-play usage,0.0
+C001563,2026-05,13.571,13.8,Background / auto-play usage,0.0
+C002133,2026-05,4.843,7.948,Bundle auto-renewal,1385.0
+C004791,2026-05,2.974,3.114,Background / auto-play usage,0.0
+C009880,2026-05,1.95,1.952,Background / auto-play usage,0.0
+C010401,2026-05,9.807,10.207,Background / auto-play usage,0.0
+C012984,2026-05,0.2,0.237,Bundle auto-renewal,16.0
+C019670,2026-05,11.161,11.189,Background / auto-play usage,0.0
+C021121,2026-05,22.995,41.628,VAS deduction,8314.0
+C021433,2026-05,0.385,0.401,Background / auto-play usage,0.0
+C022370,2026-05,12.493,12.799,Background / auto-play usage,0.0
+C026374,2026-05,24.831,38.027,Bundle auto-renewal,5888.0
+C028562,2026-05,4.609,6.041,Bundle auto-renewal,639.0
+C030160,2026-05,2.671,2.691,Background / auto-play usage,0.0
+C030508,2026-05,12.12,12.484,Background / auto-play usage,0.0
+C031666,2026-05,12.298,12.516,Background / auto-play usage,0.0
+C031765,2026-05,1.906,3.457,VAS deduction,692.0
+C039514,2026-05,0.2,0.206,Background / auto-play usage,0.0
+C041515,2026-05,2.73,4.207,Bundle auto-renewal,659.0
+C046585,2026-05,5.548,5.634,Background / auto-play usage,0.0
+C047102,2026-05,5.707,5.768,Background / auto-play usage,0.0
+C051735,2026-05,0.689,0.73,Background / auto-play usage,0.0
+C057034,2026-05,0.2,0.203,Background / auto-play usage,0.0
+C058999,2026-05,19.633,20.759,Background / auto-play usage,0.0
+C059482,2026-05,5.67,5.964,Background / auto-play usage,0.0
+C059490,2026-05,7.133,7.241,Background / auto-play usage,0.0
+C059847,2026-05,3.797,3.8,Background / auto-play usage,0.0
+C060724,2026-05,34.75,36.278,Background / auto-play usage,0.0
+C062483,2026-05,21.262,38.961,VAS deduction,7897.0
+C064844,2026-05,7.947,8.406,Background / auto-play usage,0.0
+C065193,2026-05,4.246,5.418,Bundle auto-renewal,523.0
+C066031,2026-05,5.716,6.057,Background / auto-play usage,0.0
+C071219,2026-05,6.556,6.725,Background / auto-play usage,0.0
+C072876,2026-05,12.448,12.761,Background / auto-play usage,0.0
+C074802,2026-05,18.375,25.771,Bundle auto-renewal,3300.0
+C074962,2026-05,3.691,3.732,Background / auto-play usage,0.0
+C075721,2026-05,2.922,2.985,Background / auto-play usage,0.0
+C079272,2026-05,10.027,13.754,Bundle auto-renewal,1663.0
+C079313,2026-05,8.34,8.737,Background / auto-play usage,0.0
+C006432,2026-06,11.792,19.402,Bundle auto-renewal,3405.0
+C006502,2026-06,18.167,18.191,Background / auto-play usage,0.0
+C007631,2026-06,1.567,1.908,VAS deduction,153.0
+C008947,2026-06,19.617,33.38,Rating error,6159.0
+C015575,2026-06,11.476,14.966,VAS deduction,1561.0
+C015740,2026-06,13.835,14.129,Background / auto-play usage,0.0
+C018048,2026-06,2.276,2.385,Background / auto-play usage,0.0
+C019131,2026-06,15.577,16.348,Background / auto-play usage,0.0
+C022055,2026-06,4.964,7.454,Bundle auto-renewal,1114.0
+C022784,2026-06,4.302,4.33,Background / auto-play usage,0.0
+C025995,2026-06,4.825,8.07,Rating error,1452.0
+C027695,2026-06,3.921,3.942,Background / auto-play usage,0.0
+C030347,2026-06,20.737,33.741,Rating error,5819.0
+C030935,2026-06,19.313,31.336,Bundle auto-renewal,5380.0
+C033081,2026-06,2.416,3.259,Bundle auto-renewal,377.0
+C037692,2026-06,0.2,0.204,Background / auto-play usage,0.0
+C042317,2026-06,6.947,7.197,Background / auto-play usage,0.0
+C046208,2026-06,6.101,6.334,Background / auto-play usage,0.0
+C049486,2026-06,0.2,0.201,Background / auto-play usage,0.0
+C051749,2026-06,2.779,2.849,Background / auto-play usage,0.0
+C058417,2026-06,9.885,10.183,Background / auto-play usage,0.0
+C059398,2026-06,6.167,6.234,Background / auto-play usage,0.0
+C061352,2026-06,16.872,20.723,Bundle auto-renewal,1723.0
+C064719,2026-06,15.815,21.496,Bundle auto-renewal,2542.0
+C065449,2026-06,3.03,3.046,Background / auto-play usage,0.0
+C068005,2026-06,17.656,17.98,Background / auto-play usage,0.0
+C069399,2026-06,7.568,7.599,Background / auto-play usage,0.0
+C069466,2026-06,1.358,1.398,Background / auto-play usage,0.0
+C073700,2026-06,3.739,3.818,Background / auto-play usage,0.0
+C074938,2026-06,9.019,9.46,Background / auto-play usage,0.0
+C075330,2026-06,4.697,7.419,Bundle auto-renewal,1218.0
+C000704,2026-07,17.289,31.226,Bundle auto-renewal,6255.0
+C003463,2026-07,8.684,9.197,Background / auto-play usage,0.0
+C008519,2026-07,25.441,26.85,Background / auto-play usage,0.0
+C008613,2026-07,4.35,4.45,Background / auto-play usage,0.0
+C009730,2026-07,0.2,0.209,Background / auto-play usage,0.0
+C011371,2026-07,3.343,3.493,Background / auto-play usage,0.0
+C013957,2026-07,8.252,8.652,Background / auto-play usage,0.0
+C015258,2026-07,0.2,0.21,Background / auto-play usage,0.0
+C015767,2026-07,5.946,7.169,Bundle auto-renewal,549.0
+C017665,2026-07,0.2,0.267,Rating error,30.0
+C023513,2026-07,0.2,0.292,Bundle auto-renewal,41.0
+C026661,2026-07,32.385,34.186,Background / auto-play usage,0.0
+C030148,2026-07,18.178,18.744,Background / auto-play usage,0.0
+C030729,2026-07,0.816,1.008,VAS deduction,86.0
+C031808,2026-07,9.093,16.502,Bundle auto-renewal,3325.0
+C032940,2026-07,1.467,2.225,VAS deduction,340.0
+C033627,2026-07,33.911,54.527,Bundle auto-renewal,9253.0
+C034453,2026-07,8.252,13.293,Bundle auto-renewal,2262.0
+C034982,2026-07,16.096,16.792,Background / auto-play usage,0.0
+C035308,2026-07,33.292,58.822,Rating error,11458.0
+C037886,2026-07,6.775,11.5,Bundle auto-renewal,2121.0
+C038082,2026-07,5.483,5.561,Background / auto-play usage,0.0
+C038240,2026-07,6.188,6.415,Background / auto-play usage,0.0
+C039374,2026-07,14.419,14.917,Background / auto-play usage,0.0
+C040064,2026-07,20.884,20.911,Background / auto-play usage,0.0
+C041855,2026-07,7.639,7.643,Background / auto-play usage,0.0
+C049108,2026-07,63.465,63.575,Background / auto-play usage,0.0
+C049483,2026-07,30.155,31.923,Background / auto-play usage,0.0
+C054089,2026-07,10.296,10.368,Background / auto-play usage,0.0
+C058471,2026-07,7.583,13.468,Bundle auto-renewal,2641.0
+C059076,2026-07,31.646,31.8,Background / auto-play usage,0.0
+C066231,2026-07,8.102,8.149,Background / auto-play usage,0.0
+C066703,2026-07,12.051,19.145,Rating error,3184.0
+C067786,2026-07,6.184,6.341,Background / auto-play usage,0.0
+C072443,2026-07,5.247,5.254,Background / auto-play usage,0.0
+C073654,2026-07,7.616,7.737,Background / auto-play usage,0.0
+C073887,2026-07,1.011,1.046,Background / auto-play usage,0.0
+C074690,2026-07,16.429,17.297,Background / auto-play usage,0.0
+C076270,2026-07,13.529,24.906,VAS deduction,5106.0
+C079368,2026-07,8.799,9.288,Background / auto-play usage,0.0
+C006479,2026-08,36.441,58.974,Rating error,10140.0
+C009226,2026-08,4.596,4.622,Background / auto-play usage,0.0
+C012871,2026-08,7.323,7.417,Background / auto-play usage,0.0
+C014060,2026-08,17.836,18.296,Background / auto-play usage,0.0
+C019752,2026-08,0.2,0.205,Background / auto-play usage,0.0
+C021835,2026-08,5.258,7.583,Bundle auto-renewal,1046.0
+C024458,2026-08,10.307,10.795,Background / auto-play usage,0.0
+C024617,2026-08,22.265,22.908,Background / auto-play usage,0.0
+C025776,2026-08,15.209,15.721,Background / auto-play usage,0.0
+C029348,2026-08,36.801,48.558,VAS deduction,5291.0
+C030310,2026-08,0.95,0.965,Background / auto-play usage,0.0
+C030935,2026-08,18.791,19.836,Background / auto-play usage,0.0
+C033082,2026-08,2.411,3.677,Bundle auto-renewal,570.0
+C034958,2026-08,1.445,1.512,Background / auto-play usage,0.0
+C038552,2026-08,20.962,33.014,Rating error,5424.0
+C042539,2026-08,11.084,17.17,Rating error,2739.0
+C048260,2026-08,16.117,16.597,Background / auto-play usage,0.0
+C049101,2026-08,7.396,10.813,VAS deduction,1537.0
+C049769,2026-08,0.2,0.351,Bundle auto-renewal,68.0
+C050551,2026-08,11.029,11.438,Background / auto-play usage,0.0
+C052411,2026-08,30.022,30.81,Background / auto-play usage,0.0
+C059671,2026-08,10.1,10.361,Background / auto-play usage,0.0
+C064307,2026-08,2.664,4.686,Bundle auto-renewal,910.0
+C065672,2026-08,26.943,27.084,Background / auto-play usage,0.0
+C069109,2026-08,4.298,4.506,Background / auto-play usage,0.0
+C071736,2026-08,6.636,9.013,Bundle auto-renewal,1070.0
+C073372,2026-08,4.983,5.269,Background / auto-play usage,0.0
+C074818,2026-08,3.26,3.401,Background / auto-play usage,0.0
+C076451,2026-08,69.522,73.519,Background / auto-play usage,0.0
+C078354,2026-08,10.645,15.099,Bundle auto-renewal,2005.0
+C000763,2026-09,9.778,10.324,Background / auto-play usage,0.0
+C002410,2026-09,1.949,2.406,Rating error,206.0
+C009004,2026-09,3.289,5.958,Bundle auto-renewal,1204.0
+C010451,2026-09,0.2,0.209,Background / auto-play usage,0.0
+C010845,2026-09,0.2,0.212,Background / auto-play usage,0.0
+C010914,2026-09,14.033,18.461,VAS deduction,1998.0
+C013232,2026-09,16.583,17.12,Background / auto-play usage,0.0
+C014096,2026-09,17.559,18.164,Background / auto-play usage,0.0
+C014534,2026-09,4.104,4.314,Background / auto-play usage,0.0
+C015021,2026-09,2.188,2.689,Rating error,226.0
+C020609,2026-09,1.834,3.277,VAS deduction,651.0
+C022499,2026-09,13.78,13.849,Background / auto-play usage,0.0
+C023290,2026-09,4.357,4.542,Background / auto-play usage,0.0
+C031669,2026-09,47.878,71.375,Bundle auto-renewal,10602.0
+C037590,2026-09,2.637,3.226,Bundle auto-renewal,266.0
+C039043,2026-09,3.505,4.494,Bundle auto-renewal,446.0
+C041426,2026-09,26.849,43.59,Bundle auto-renewal,7553.0
+C043494,2026-09,3.294,3.383,Background / auto-play usage,0.0
+C045256,2026-09,7.727,11.23,Bundle auto-renewal,1580.0
+C047701,2026-09,1.713,2.208,Bundle auto-renewal,223.0
+C051737,2026-09,3.973,4.054,Background / auto-play usage,0.0
+C052027,2026-09,3.122,3.278,Background / auto-play usage,0.0
+C052685,2026-09,11.661,12.338,Background / auto-play usage,0.0
+C055071,2026-09,5.985,6.254,Background / auto-play usage,0.0
+C059307,2026-09,0.2,0.3,Bundle auto-renewal,45.0
+C060125,2026-09,3.912,3.959,Background / auto-play usage,0.0
+C061048,2026-09,35.848,47.366,Rating error,5197.0
+C066649,2026-09,6.968,9.929,Bundle auto-renewal,1336.0
+C069623,2026-09,24.532,24.892,Background / auto-play usage,0.0
+C072049,2026-09,3.053,3.154,Background / auto-play usage,0.0
+C072982,2026-09,1.755,2.306,Bundle auto-renewal,249.0
+C074114,2026-09,16.596,16.888,Background / auto-play usage,0.0
+C074362,2026-09,8.337,11.54,Bundle auto-renewal,1445.0
+C074620,2026-09,4.752,4.773,Background / auto-play usage,0.0
+C076596,2026-09,1.864,1.972,Background / auto-play usage,0.0
+C078810,2026-09,42.067,42.839,Background / auto-play usage,0.0
+C000196,2026-10,2.491,2.597,Background / auto-play usage,0.0
+C003722,2026-10,15.504,25.109,Rating error,4346.0
+C004447,2026-10,0.2,0.363,Bundle auto-renewal,74.0
+C005999,2026-10,4.204,6.192,VAS deduction,900.0
+C006238,2026-10,2.247,2.297,Background / auto-play usage,0.0
+C010868,2026-10,3.4,3.597,Background / auto-play usage,0.0
+C016257,2026-10,2.742,2.795,Background / auto-play usage,0.0
+C022640,2026-10,1.799,3.396,Bundle auto-renewal,723.0
+C023286,2026-10,6.508,6.78,Background / auto-play usage,0.0
+C026624,2026-10,22.107,23.034,Background / auto-play usage,0.0
+C028869,2026-10,4.309,7.047,Rating error,1239.0
+C031766,2026-10,9.351,13.102,VAS deduction,1697.0
+C035934,2026-10,23.916,34.471,Rating error,4776.0
+C036258,2026-10,7.569,7.944,Background / auto-play usage,0.0
+C039021,2026-10,2.269,2.354,Background / auto-play usage,0.0
+C040281,2026-10,4.974,8.484,Bundle auto-renewal,1588.0
+C043429,2026-10,0.2,0.261,VAS deduction,28.0
+C053855,2026-10,14.32,24.434,Rating error,4576.0
+C058877,2026-10,4.92,5.161,Background / auto-play usage,0.0
+C061030,2026-10,3.524,5.76,Rating error,1012.0
+C062645,2026-10,6.115,6.268,Background / auto-play usage,0.0
+C062798,2026-10,9.143,9.263,Background / auto-play usage,0.0
+C063849,2026-10,6.153,6.469,Background / auto-play usage,0.0
+C065641,2026-10,12.86,15.708,VAS deduction,1289.0
+C069066,2026-10,6.341,7.893,Bundle auto-renewal,703.0
+C004265,2026-11,39.742,41.0,Background / auto-play usage,0.0
+C004656,2026-11,3.879,3.906,Background / auto-play usage,0.0
+C007437,2026-11,6.945,9.389,VAS deduction,1109.0
+C013356,2026-11,0.2,0.21,Background / auto-play usage,0.0
+C015989,2026-11,6.231,6.435,Background / auto-play usage,0.0
+C017762,2026-11,13.601,14.272,Background / auto-play usage,0.0
+C019566,2026-11,16.241,28.663,Rating error,5637.0
+C020141,2026-11,9.76,10.223,Background / auto-play usage,0.0
+C020440,2026-11,0.2,0.331,Rating error,59.0
+C025402,2026-11,13.874,14.381,Background / auto-play usage,0.0
+C035437,2026-11,6.94,10.694,Bundle auto-renewal,1703.0
+C039018,2026-11,3.01,3.992,Rating error,446.0
+C039979,2026-11,7.55,11.67,VAS deduction,1870.0
+C040998,2026-11,2.938,2.979,Background / auto-play usage,0.0
+C041797,2026-11,3.578,3.614,Background / auto-play usage,0.0
+C042885,2026-11,3.582,3.675,Background / auto-play usage,0.0
+C049671,2026-11,9.662,13.82,VAS deduction,1887.0
+C050527,2026-11,14.107,26.268,VAS deduction,5519.0
+C051911,2026-11,94.2,94.385,Background / auto-play usage,0.0
+C056853,2026-11,10.387,12.713,Rating error,1055.0
+C057256,2026-11,10.385,10.567,Background / auto-play usage,0.0
+C063129,2026-11,59.93,60.421,Background / auto-play usage,0.0
+C064259,2026-11,17.067,17.135,Background / auto-play usage,0.0
+C068411,2026-11,8.529,13.172,VAS deduction,2107.0
+C069251,2026-11,12.927,12.963,Background / auto-play usage,0.0
+C071930,2026-11,2.836,4.119,VAS deduction,583.0
+C075399,2026-11,5.715,6.746,VAS deduction,468.0
+C076463,2026-11,5.461,5.701,Background / auto-play usage,0.0
+C009700,2026-12,1.22,1.276,Background / auto-play usage,0.0
+C013040,2026-12,2.095,2.795,VAS deduction,318.0
+C013101,2026-12,0.2,0.342,Rating error,65.0
+C013419,2026-12,3.846,4.627,VAS deduction,355.0
+C015285,2026-12,3.735,3.898,Background / auto-play usage,0.0
+C019017,2026-12,8.464,8.631,Background / auto-play usage,0.0
+C020527,2026-12,2.629,3.517,VAS deduction,404.0
+C020920,2026-12,2.387,4.215,Bundle auto-renewal,832.0
+C021903,2026-12,11.847,12.16,Background / auto-play usage,0.0
+C026592,2026-12,1.655,2.508,Rating error,388.0
+C027453,2026-12,9.995,17.229,Bundle auto-renewal,3292.0
+C030701,2026-12,13.731,19.777,Rating error,2751.0
+C031288,2026-12,6.47,6.583,Background / auto-play usage,0.0
+C042592,2026-12,12.674,19.103,VAS deduction,2926.0
+C045208,2026-12,3.18,4.484,Bundle auto-renewal,593.0
+C045445,2026-12,8.208,14.04,Bundle auto-renewal,2654.0
+C048543,2026-12,3.46,3.523,Background / auto-play usage,0.0
+C049645,2026-12,2.043,3.686,Bundle auto-renewal,748.0
+C051509,2026-12,3.187,5.504,Bundle auto-renewal,1054.0
+C054018,2026-12,4.248,4.346,Background / auto-play usage,0.0
+C056024,2026-12,54.457,56.657,Background / auto-play usage,0.0
+C059449,2026-12,4.667,7.088,Rating error,1101.0
+C063076,2026-12,18.426,34.11,Bundle auto-renewal,7136.0
+C063302,2026-12,24.194,34.008,Bundle auto-renewal,4465.0
+C067622,2026-12,1.114,1.147,Background / auto-play usage,0.0
+C068301,2026-12,0.2,0.34,VAS deduction,64.0
+C069393,2026-12,0.2,0.362,VAS deduction,74.0
+C069427,2026-12,1.136,1.185,Background / auto-play usage,0.0
+C075702,2026-12,7.693,7.778,Background / auto-play usage,0.0
+C078347,2026-12,31.247,52.132,Bundle auto-renewal,9503.0
+C079796,2026-12,35.619,36.259,Background / auto-play usage,0.0
+C079999,2026-12,7.422,10.013,Bundle auto-renewal,1179.0
