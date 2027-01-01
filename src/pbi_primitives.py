@@ -6,7 +6,7 @@ import uuid
 import config as C
 
 AUTHOR = "Olumuyiwa Ayomide Olorunfemi"
-OR, BLK, CARD, GREY = "#0F9488", "#10201F", "#FFFFFF", "#6B7A79"
+OR, BLK, CARD, GREY = "#E40000", "#1C1416", "#FFFFFF", "#76686B"
 W, H = 1280, 720
 
 

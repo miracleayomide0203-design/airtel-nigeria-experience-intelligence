@@ -1,4 +1,4 @@
-"""Shared constants for SignalEdge (Kairo Mobile Nigeria, a fictional operator). All data is synthetic."""
+"""Shared constants for the Airtel Nigeria Experience & Value Intelligence project. Public figures are real; LGA, site and customer detail is modelled."""
 from pathlib import Path
 import pandas as pd
 
@@ -9,7 +9,7 @@ MONTHS = pd.period_range("2024-01", "2026-12", freq="M")
 DAYS = pd.date_range("2024-01-01", "2026-12-31", freq="D")
 AUTHOR = "Olumuyiwa Ayomide Olorunfemi"
 OPERATOR = "Airtel Nigeria"
-PRODUCT = "SignalEdge"
+PRODUCT = "AirtelNigeriaExperience"
 
 # Airtel Nigeria customers (millions, Airtel Africa filings): Dec-24 52.1, Mar-25 53.3, Sep-25 53.6, Dec-25 56.2, Mar-26 58.3, Sep-26 61.7.
 # Jan-Sep 2024 and Dec 2026 are modelled (NIN-SIM barring dip in 2024; run-rate growth after Sep 2026).

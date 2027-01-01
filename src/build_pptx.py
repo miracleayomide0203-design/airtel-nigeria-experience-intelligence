@@ -1,4 +1,4 @@
-"""Board deck (reports/SignalEdge_Airtel_Nigeria_Board_Deck.pptx) with native, editable charts."""
+"""Board deck (reports/Airtel_Nigeria_Experience_Board_Deck.pptx) with native, editable charts."""
 import json
 import pandas as pd
 from pptx import Presentation
@@ -11,7 +11,7 @@ from pptx.util import Inches, Pt
 from config import ROOT, PROC, MODELS, REPORTS, AUTHOR
 
 PUB = ROOT / "data" / "public"
-TEAL, DEEP, INK, MUTE, LIGHT, RED, VIO, AMB, BG = (RGBColor(*x) for x in [(15, 148, 136), (11, 94, 87), (16, 32, 31), (107, 122, 121), (223, 243, 239), (239, 93, 106), (124, 108, 242), (229, 154, 29), (238, 245, 244)])
+TEAL, DEEP, INK, MUTE, LIGHT, RED, VIO, AMB, BG = (RGBColor(*x) for x in [(228, 0, 0), (140, 0, 0), (28, 20, 22), (118, 104, 107), (253, 231, 231), (71, 85, 105), (124, 108, 242), (229, 154, 29), (246, 242, 242)])
 WHITE = RGBColor(255, 255, 255)
 HF, BF = "Calibri", "Calibri"
 prs = Presentation(); prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
@@ -86,9 +86,9 @@ def chart(s, kind, x, y, w, h, cats, series, colors=None, labels=True, fmt='#,##
         pl = ch.plots[0]; pl.has_data_labels = True; dl = pl.data_labels; dl.number_format = fmt; dl.number_format_is_linked = False; dl.font.size = Pt(10); dl.font.color.rgb = INK
         if kind in (XL_CHART_TYPE.COLUMN_CLUSTERED, XL_CHART_TYPE.BAR_CLUSTERED): dl.position = XL_LABEL_POSITION.OUTSIDE_END
         if kind in (XL_CHART_TYPE.LINE, XL_CHART_TYPE.LINE_MARKERS): dl.position = XL_LABEL_POSITION.ABOVE
-    va = ch.value_axis; va.has_major_gridlines = True; va.major_gridlines.format.line.color.rgb = RGBColor(225, 233, 232); va.format.line.fill.background()
+    va = ch.value_axis; va.has_major_gridlines = True; va.major_gridlines.format.line.color.rgb = RGBColor(236, 226, 226); va.format.line.fill.background()
     va.tick_labels.font.size = Pt(10); va.tick_labels.number_format = fmt; va.tick_labels.number_format_is_linked = False
-    ca = ch.category_axis; ca.tick_labels.font.size = Pt(10); ca.format.line.color.rgb = RGBColor(210, 220, 219); ca.tick_label_position = XL_TICK_LABEL_POSITION.LOW
+    ca = ch.category_axis; ca.tick_labels.font.size = Pt(10); ca.format.line.color.rgb = RGBColor(222, 208, 208); ca.tick_label_position = XL_TICK_LABEL_POSITION.LOW
     return ch
 
 
@@ -102,7 +102,7 @@ def table(s, x, y, w, rows, cols_w, head_fill=TEAL, size=11):
             num = j > 0 and i > 0 and (sv[:1].isdigit() or sv[:1] in '\u20a6$-' ) and len(sv) < 14
             p.alignment = PP_ALIGN.RIGHT if num else PP_ALIGN.LEFT
             c.margin_left = c.margin_right = Inches(.08); c.margin_top = c.margin_bottom = Inches(.03)
-            c.fill.solid(); c.fill.fore_color.rgb = head_fill if i == 0 else (WHITE if i % 2 else RGBColor(246, 250, 249))
+            c.fill.solid(); c.fill.fore_color.rgb = head_fill if i == 0 else (WHITE if i % 2 else RGBColor(251, 246, 246))
             p.runs[0].font.color.rgb = WHITE if i == 0 else INK; p.runs[0].font.bold = i == 0
     return t
 
@@ -121,16 +121,16 @@ def main():
     m26 = [f"2026-{k:02d}" for k in range(1, 13)]; MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     # 1 title
     s = slide(None, dark=True)
-    tb(s, .8, 1.5, 11.5, .5, "SIGNALEDGE  \u00b7  INDEPENDENT ANALYSIS OF AIRTEL NIGERIA", 14, True, RGBColor(153, 246, 228))
+    tb(s, .8, 1.5, 11.5, .5, "INDEPENDENT ANALYSIS OF AIRTEL NIGERIA", 14, True, RGBColor(255, 200, 200))
     tb(s, .8, 2.1, 11.5, 2.0, ["Airtel Nigeria is winning on money", "and losing on experience"], 44, True, WHITE, font=HF)
     tb(s, .8, 4.35, 11, .9, "Where complaints, compensation and churn come from, what they cost in naira, and a \u20a660bn fix-first plan that pays back in about 15 months", 18, False, LIGHT)
-    tb(s, .8, 5.7, 11, .4, "Public data: Airtel Africa results, NCC, NBS  \u00b7  LGA, site and customer detail modelled to match public totals  \u00b7  Not affiliated with Airtel", 12, False, RGBColor(153, 246, 228))
+    tb(s, .8, 5.7, 11, .4, "Public data: Airtel Africa results, NCC, NBS  \u00b7  LGA, site and customer detail modelled to match public totals  \u00b7  Not affiliated with Airtel", 12, False, RGBColor(255, 200, 200))
     # 2 answer
     s = slide("The answer on one page", "Public: Airtel Africa H1 FY27, NCC. Modelled: naira at risk, plan")
     stat(s, .6, 1.45, 2.9, "$1,008m", "revenue Apr\u2013Sep 2026, +26.6% cc")
     stat(s, 3.7, 1.45, 2.9, "58.2%", "EBITDA margin, H1 FY27")
-    stat(s, 6.8, 1.45, 2.9, "55.4%", "of all telecom complaints, H1 2026", RED)
-    stat(s, 9.9, 1.45, 2.85, "75%", "of Airtel complaints are network quality", RED)
+    stat(s, 6.8, 1.45, 2.9, "55.4%", "of all telecom complaints, H1 2026", DEEP)
+    stat(s, 9.9, 1.45, 2.85, "75%", "of Airtel complaints are network quality", DEEP)
     box(s, .6, 2.95, 12.15, 3.8)
     tb(s, .95, 3.2, 11.5, 3.4, [
         "1.  The problem is in the network, not the call centre. Airtel resolves 99.38% of complaints, but it gets 3.4 complaints per 1,000 lines, against 1.3 at MTN.",
@@ -139,7 +139,7 @@ def main():
         f"4.  Spend {bn(PL['budget'])} where it protects the most revenue: capacity in congested LGAs, solar hybrid, fibre diversity, save-offers and billing transparency. It protects {bn(PL['selected_benefit'])} a year, with a {PL['payback_months']}-month payback."], 15, False, INK)
     # 3 money
     s = slide("Money is strong: revenue up 105% in two years, margin near 58%", "Public: Airtel Africa results, Nigeria mobile services, US$m")
-    ch = chart(s, XL_CHART_TYPE.COLUMN_CLUSTERED, .6, 1.35, 7.6, 5.4, [q.replace(" FY", " '") for q in Qq.quarter], [("Revenue (US$m)", list(Qq.revenue_usd_m)), ("EBITDA (US$m)", list(Qq.ebitda_usd_m))], [TEAL, RGBColor(94, 234, 212)], legend=True)
+    ch = chart(s, XL_CHART_TYPE.COLUMN_CLUSTERED, .6, 1.35, 7.6, 5.4, [q.replace(" FY", " '") for q in Qq.quarter], [("Revenue (US$m)", list(Qq.revenue_usd_m)), ("EBITDA (US$m)", list(Qq.ebitda_usd_m))], [TEAL, RGBColor(255, 143, 143)], legend=True)
     stat(s, 8.6, 1.35, 4.15, "49.0% \u2192 57.5%", "EBITDA margin, Q3 FY25 to Q2 FY27")
     stat(s, 8.6, 2.8, 4.15, "\u20a63,771", "ARPU Apr\u2013Sep 2026, up 28.7%")
     stat(s, 8.6, 4.25, 4.15, "$177m", "capex H1 FY27, up 140%")
@@ -214,7 +214,7 @@ def main():
                               ["LGA KPIs, breaches, credits, outages", "Modelled, matched to NCC rules and industry totals", "Modelled"], ["Customers, churn, save-list", "Modelled panel of 80,000 customers, weighted to Airtel's base", "Modelled"],
                               ["Models", f"Churn AUC {c['auc']:.2f}; breach warning AUC {MET['breach_warning']['auc']:.2f}; SIM-box precision {MET['simbox']['precision_at_k']:.2f}", "Tested on held-out data"]], [3.6, 6.6, 1.95], size=12)
     tb(s, .6, 4.5, 12, 1.8, ["Independent analysis by " + AUTHOR + ". Not affiliated with or endorsed by Airtel.", "With Airtel's CDR, network KPI and billing data, the same pipeline runs unchanged and the modelled layers become real."], 14, False, INK)
-    out = REPORTS / "SignalEdge_Airtel_Nigeria_Board_Deck.pptx"
+    out = REPORTS / "Airtel_Nigeria_Experience_Board_Deck.pptx"
     prs.save(out); print("deck:", out.name, N[0], "slides")
 
 

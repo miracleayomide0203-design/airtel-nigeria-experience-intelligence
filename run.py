@@ -1,4 +1,4 @@
-"""Run the full SignalEdge pipeline end to end."""
+"""Run the full AirtelNigeriaExperience pipeline end to end."""
 import subprocess
 import sys
 from pathlib import Path

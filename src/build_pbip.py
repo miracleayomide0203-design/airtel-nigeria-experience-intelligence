@@ -1,8 +1,8 @@
-"""Generate the Power BI Project (powerbi/SignalEdge.pbip): semantic model + 6-page report for the Airtel Nigeria analysis.
+"""Generate the Power BI Project (powerbi/AirtelNigeriaExperience.pbip): semantic model + 6-page report for the Airtel Nigeria analysis.
 
 * Data is embedded in each Power Query (M) expression as base64 raw-deflate CSV, so no file paths are needed.
 * model.bim uses compatibilityLevel 1550; report.json is the legacy format with visualContainers, with a base theme and a custom theme.
-Open: extract the zip fully, double-click SignalEdge.pbip, click Refresh.  Run:  python build_pbip.py (from src)
+Open: extract the zip fully, double-click AirtelNigeriaExperience.pbip, click Refresh.  Run:  python build_pbip.py (from src)
 """
 import base64
 import io
@@ -16,22 +16,22 @@ import config as C
 from pbi_primitives import Z, agg, col, color, container, lit, mea, slicer, textbox, visual
 
 OUT = C.ROOT / "powerbi"
-NAME = "SignalEdge"
+NAME = "AirtelNigeria_Experience"
 AUTHOR = C.AUTHOR
-PINK, PLUM, MUT, BG = "#0F9488", "#10201F", "#6B7A79", "#EEF5F4"
+PINK, PLUM, MUT, BG = "#E40000", "#1C1416", "#76686B", "#F6F2F2"
 W, H = 1280, 720
 PROC = C.ROOT / "data" / "processed"
 PUB = C.ROOT / "data" / "public"
 
 THEME = {
-    "name": "SignalEdge - Teal Glass",
-    "dataColors": ["#0F9488", "#5EEAD4", "#7C6CF2", "#E59A1D", "#EF5D6A", "#94A3B8", "#0B6F66", "#C4B5FD"],
-    "background": "#FFFFFF", "foreground": "#10201F", "tableAccent": "#0F9488",
-    "good": "#16A34A", "neutral": "#E59A1D", "bad": "#EF5D6A", "maximum": "#0B6F66", "center": "#5EEAD4", "minimum": "#DFF3EF",
-    "textClasses": {"label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#344241"},
-                    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#10201F"},
-                    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#10201F"},
-                    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#10201F"}},
+    "name": "Airtel Nigeria - Red",
+    "dataColors": ["#E40000", "#FF8F8F", "#7C6CF2", "#E59A1D", "#EF5D6A", "#94A3B8", "#B30000", "#C4B5FD"],
+    "background": "#FFFFFF", "foreground": "#1C1416", "tableAccent": "#E40000",
+    "good": "#16A34A", "neutral": "#E59A1D", "bad": "#EF5D6A", "maximum": "#B30000", "center": "#FF8F8F", "minimum": "#FDE7E7",
+    "textClasses": {"label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#3A3033"},
+                    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1C1416"},
+                    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1C1416"},
+                    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1C1416"}},
     "visualStyles": {"*": {"*": {"border": [{"show": False}], "dropShadow": [{"show": False}],
                                   "background": [{"show": True, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}]}}},
 }
@@ -130,7 +130,7 @@ PAGES = []
 def card(m, title, hero=False):
     o = {"labels": [{"properties": {"color": color("#FFFFFF" if hero else PLUM), "fontSize": lit("24D")}}],
          "categoryLabels": [{"properties": {"show": lit("false")}}]}
-    return visual("card", {"Values": [m]}, title, bg="#0F9488" if hero else "#FFFFFF", objects=o, title_color="#DFF3EF" if hero else MUT)
+    return visual("card", {"Values": [m]}, title, bg="#E40000" if hero else "#FFFFFF", objects=o, title_color="#FDE7E7" if hero else MUT)
 
 
 def statemap(m, title):
@@ -215,25 +215,25 @@ def main():
     (rp / "StaticResources" / "SharedResources" / "BaseThemes").mkdir(parents=True)
     (rp / "StaticResources" / "RegisteredResources").mkdir(parents=True)
     (rp / "StaticResources" / "SharedResources" / "BaseThemes" / "CY24SU10.json").write_text(json.dumps(dict(THEME, name="CY24SU10"), indent=2))
-    (rp / "StaticResources" / "RegisteredResources" / "SignalEdge_Theme.json").write_text(json.dumps(THEME, indent=2))
-    (OUT / "SignalEdge_Theme.json").write_text(json.dumps(THEME, indent=2))
+    (rp / "StaticResources" / "RegisteredResources" / "AirtelNigeria_Theme.json").write_text(json.dumps(THEME, indent=2))
+    (OUT / "AirtelNigeria_Theme.json").write_text(json.dumps(THEME, indent=2))
     (rp / "definition.pbir").write_text(json.dumps({"version": "1.0", "datasetReference": {"byPath": {"path": f"../{NAME}.SemanticModel"}, "byConnection": None}}, indent=2))
     sections = [{"name": f"ReportSection{i:02d}", "displayName": t, "displayOption": 1, "width": W, "height": H,
                  "config": json.dumps({"objects": {"background": [{"properties": {"color": color(BG), "transparency": lit("0D")}}],
                                                    "outspace": [{"properties": {"color": color(BG)}}]}}),
                  "filters": "[]", "ordinal": i, "visualContainers": v} for i, (t, v) in enumerate(PAGES)]
     cfg = {"version": "5.61", "themeCollection": {"baseTheme": {"name": "CY24SU10", "version": "5.61", "type": 2},
-                                                  "customTheme": {"name": "SignalEdge_Theme.json", "version": "5.61", "type": 1}},
+                                                  "customTheme": {"name": "AirtelNigeria_Theme.json", "version": "5.61", "type": 1}},
            "activeSectionIndex": 0, "defaultDrillFilterOtherVisuals": True,
            "settings": {"useNewFilterPaneExperience": True, "allowChangeFilterTypes": True, "useStylableVisualContainerHeader": True, "exportDataMode": 1, "useEnhancedTooltips": True}}
     report = {"config": json.dumps(cfg), "layoutOptimization": 0, "resourcePackages": [
         {"resourcePackage": {"name": "SharedResources", "type": 2, "disabled": False, "items": [{"type": 202, "path": "BaseThemes/CY24SU10.json", "name": "CY24SU10"}]}},
-        {"resourcePackage": {"name": "RegisteredResources", "type": 1, "disabled": False, "items": [{"type": 201, "path": "SignalEdge_Theme.json", "name": "SignalEdge_Theme.json"}]}}],
+        {"resourcePackage": {"name": "RegisteredResources", "type": 1, "disabled": False, "items": [{"type": 201, "path": "AirtelNigeria_Theme.json", "name": "AirtelNigeria_Theme.json"}]}}],
         "sections": sections}
     (rp / "report.json").write_text(json.dumps(report, indent=2, ensure_ascii=False))
     (OUT / f"{NAME}.pbip").write_text(json.dumps({"version": "1.0", "artifacts": [{"report": {"path": f"{NAME}.Report"}}], "settings": {"enableAutoRecovery": True}}, indent=2))
     (OUT / "measures.dax").write_text("\n\n".join(f"{n} =\n{e}" for n, e, _ in MEASURES) + "\n")
-    (OUT / "OPEN_ME_FIRST.md").write_text(f"""# Open the SignalEdge Power BI project
+    (OUT / "OPEN_ME_FIRST.md").write_text(f"""# Open the Airtel Nigeria Experience Power BI project
 
 1. Download the repository as a zip and **extract all files** (opening from inside the zip fails).
 2. Open Power BI Desktop (2024 or later) and double-click `{NAME}.pbip`.

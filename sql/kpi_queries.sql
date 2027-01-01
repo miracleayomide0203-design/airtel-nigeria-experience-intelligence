@@ -1,4 +1,4 @@
--- SignalEdge KPI queries (SQLite). Each query is named with a "-- name:" line; run by src/sql_pipeline.py.
+-- AirtelNigeriaExperience KPI queries (SQLite). Each query is named with a "-- name:" line; run by src/sql_pipeline.py.
 
 -- name: yearly_pnl
 SELECT substr(month, 1, 4) AS year, ROUND(SUM(rev_total) / 1e9, 2) AS revenue_bn, ROUND(SUM(ebitda) / 1e9, 2) AS ebitda_bn,

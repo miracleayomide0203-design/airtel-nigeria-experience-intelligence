@@ -2,7 +2,7 @@
   "version": "1.0",
   "datasetReference": {
     "byPath": {
-      "path": "../SignalEdge.SemanticModel"
+      "path": "../AirtelNigeria_Experience.SemanticModel"
     },
     "byConnection": null
   }

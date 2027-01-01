@@ -1,44 +1,44 @@
 {
   "name": "CY24SU10",
   "dataColors": [
-    "#0F9488",
-    "#5EEAD4",
+    "#E40000",
+    "#FF8F8F",
     "#7C6CF2",
     "#E59A1D",
     "#EF5D6A",
     "#94A3B8",
-    "#0B6F66",
+    "#B30000",
     "#C4B5FD"
   ],
   "background": "#FFFFFF",
-  "foreground": "#10201F",
-  "tableAccent": "#0F9488",
+  "foreground": "#1C1416",
+  "tableAccent": "#E40000",
   "good": "#16A34A",
   "neutral": "#E59A1D",
   "bad": "#EF5D6A",
-  "maximum": "#0B6F66",
-  "center": "#5EEAD4",
-  "minimum": "#DFF3EF",
+  "maximum": "#B30000",
+  "center": "#FF8F8F",
+  "minimum": "#FDE7E7",
   "textClasses": {
     "label": {
       "fontFace": "Segoe UI",
       "fontSize": 10,
-      "color": "#344241"
+      "color": "#3A3033"
     },
     "title": {
       "fontFace": "Segoe UI Semibold",
       "fontSize": 12,
-      "color": "#10201F"
+      "color": "#1C1416"
     },
     "header": {
       "fontFace": "Segoe UI Semibold",
       "fontSize": 12,
-      "color": "#10201F"
+      "color": "#1C1416"
     },
     "callout": {
       "fontFace": "Segoe UI Semibold",
       "fontSize": 26,
-      "color": "#10201F"
+      "color": "#1C1416"
     }
   },
   "visualStyles": {

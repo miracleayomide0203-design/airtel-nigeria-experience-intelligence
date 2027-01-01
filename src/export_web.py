@@ -1,4 +1,4 @@
-"""Build docs/data.js for the SignalEdge dashboard: every card carries its source tag (Public or Modelled)."""
+"""Build docs/data.js for the AirtelNigeriaExperience dashboard: every card carries its source tag (Public or Modelled)."""
 import json
 import numpy as np
 import pandas as pd

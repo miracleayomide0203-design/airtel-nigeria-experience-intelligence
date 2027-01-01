@@ -1,6 +1,6 @@
-# SignalEdge · Airtel Nigeria experience & value command centre
+# Airtel Nigeria · Experience & Value Intelligence
 
-**Live dashboard:** https://miracleayomide0203-design.github.io/signaledge-airtel-nigeria/
+**Live dashboard:** https://miracleayomide0203-design.github.io/airtel-nigeria-experience-intelligence/
 **Author:** Olumuyiwa Ayomide Olorunfemi
 
 An independent analysis of what is hurting Airtel Nigeria in 2026, and where the next naira should go. It is not affiliated with or endorsed by Airtel.
@@ -74,9 +74,9 @@ LGA search and a next-week breach watchlist (the bell) work on every page.
 ## Deliverables
 
 - `docs/`: the live dashboard (HTML/SVG, no framework) and its data
-- `reports/SignalEdge_Airtel_Nigeria_Board_Deck.pptx`: 13-slide board deck with native, editable charts
-- `reports/SignalEdge_Airtel_Nigeria_Summary.pdf`: two-page summary
-- `powerbi/SignalEdge.pbip`: Power BI project with 12 tables, 23 DAX measures and 6 pages. Read `powerbi/OPEN_ME_FIRST.md`, extract the zip fully and click Refresh.
+- `reports/Airtel_Nigeria_Experience_Board_Deck.pptx`: 13-slide board deck with native, editable charts
+- `reports/Airtel_Nigeria_Experience_Summary.pdf`: two-page summary
+- `powerbi/Airtel Nigeria Experience & Value Intelligence.pbip`: Power BI project with 12 tables, 23 DAX measures and 6 pages. Read `powerbi/OPEN_ME_FIRST.md`, extract the zip fully and click Refresh.
 - `sql/kpi_queries.sql`: SQLite queries; results are in `reports/sql/`
 - `reports/linkedin_pngs/`: 4:5 images of every page
 - `data/public/`: every public figure, each with its source URL
