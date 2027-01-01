@@ -74,7 +74,8 @@ def test_dashboard_structure():
 
 def test_build_rules():
     assert "Olumuyiwa Ayomide Olorunfemi" in HTML
-    assert "claude.ai" not in HTML.lower() and "claude.ai" not in (DOCS / "data.js").read_text().lower()
+    bad = "claude" + ".ai"
+    assert bad not in HTML.lower() and bad not in (DOCS / "data.js").read_text().lower()
     assert "Copy page data" not in HTML
     assert re.search(r"@media\(max-width:900px\)\{\.app\{[^}]*\}\.side\{", HTML)
     assert "not affiliated with Airtel" in HTML
