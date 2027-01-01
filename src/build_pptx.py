@@ -121,7 +121,7 @@ def main():
     m26 = [f"2026-{k:02d}" for k in range(1, 13)]; MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     # 1 title
     s = slide(None, dark=True)
-    tb(s, .8, 1.5, 11.5, .5, "INDEPENDENT ANALYSIS OF AIRTEL NIGERIA", 14, True, RGBColor(255, 200, 200))
+    tb(s, .8, 1.5, 11.5, .5, "INDEPENDENT ANALYSIS  \u00b7  PREPARED FOR AIRTEL NIGERIA LEADERSHIP", 14, True, RGBColor(255, 200, 200))
     tb(s, .8, 2.1, 11.5, 2.0, ["Airtel Nigeria is winning on money", "and losing on experience"], 44, True, WHITE, font=HF)
     tb(s, .8, 4.35, 11, .9, "Where complaints, compensation and churn come from, what they cost in naira, and a \u20a660bn fix-first plan that pays back in about 15 months", 18, False, LIGHT)
     tb(s, .8, 5.7, 11, .4, "Public data: Airtel Africa results, NCC, NBS  \u00b7  LGA, site and customer detail modelled to match public totals  \u00b7  Not affiliated with Airtel", 12, False, RGBColor(255, 200, 200))

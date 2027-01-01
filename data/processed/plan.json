@@ -1,10 +1,10 @@
 {
  "budget": 60000000000.0,
- "selected_fixes": 99,
- "selected_cost": 59998018610.0,
- "selected_benefit": 48920821326.0,
- "payback_months": 14.7,
- "lgas_covered": 73,
+ "selected_fixes": 106,
+ "selected_cost": 59985618610.0,
+ "selected_benefit": 48725471740.0,
+ "payback_months": 14.8,
+ "lgas_covered": 77,
  "at_risk_total": 98739107719.06357,
  "ramp": [
   {
@@ -14,18 +14,18 @@
   },
   {
    "quarter": "Q2 2027",
-   "spend": 14393200000.0,
-   "protected": 6397701871.375
+   "spend": 14901700000.0,
+   "protected": 6438537907.625
   },
   {
    "quarter": "Q3 2027",
-   "spend": 15019500000.0,
-   "protected": 8794886503.75
+   "spend": 13266000000.0,
+   "protected": 8736262166.0
   },
   {
    "quarter": "Q4 2027",
-   "spend": 15721500000.0,
-   "protected": 11088879744.25
+   "spend": 16954100000.0,
+   "protected": 10965000672.0
   }
  ],
  "scenarios": [
@@ -47,13 +47,13 @@
   },
   {
    "scenario": "Fix-first plan delivered (full-year effect)",
-   "ebitda_ngn": 48920821326.0
+   "ebitda_ngn": 48725471740.0
   }
  ],
  "spend_by_fix": {
-  "Capacity (carrier add / small cells)": 27000000000.0,
-  "Solar hybrid + lithium": 22944000000.0,
-  "Fibre route diversity": 8322600000.0,
+  "Capacity (carrier add / small cells)": 26838000000.0,
+  "Solar hybrid + lithium": 22824000000.0,
+  "Fibre route diversity": 8592200000.0,
   "Churn save-offers (top 10% scores)": 886218610.0,
   "Billing transparency (usage alerts, renewal opt-in)": 450000000.0,
   "Site security upgrade": 395200000.0

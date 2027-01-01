@@ -73,8 +73,6 @@ def run(o=None, mr=None, pl=None):
         t = t.fillna(0)
         t["care"] = t.complaints * CARE_COST_PER_COMPLAINT
         t["cost"] = t.credits + t.fines + t.outage + t.care
-        if y == "2026":
-            t["cost"] = t.cost + LR.set_index("lga_id").churn_value.reindex(t.index).fillna(0)
         subs = P[P.month == f"{y}-12"].merge(C[["customer_id", "lga_id"]], on="customer_id").groupby("lga_id").w.sum()
         t["subs"] = subs.reindex(t.index).fillna(1)
         t["per10k"] = t.complaints / t.subs * 1e4
@@ -82,9 +80,10 @@ def run(o=None, mr=None, pl=None):
         return t
 
     LY = {y: lga_year(y) for y in YEARS}
+    F["complaints"] = F.complaints.round()
     F["cost_poor_exp"] = F.credits + F.fine_exposure + F.outage_rev_lost + F.care_cost
-    F["nq_complaints"] = CP[CP.category.isin(["Poor voice / no signal", "Poor data / slow internet", "Call drops"])].groupby("month").w.sum().reindex(F.index).fillna(0)
-    F["dep_complaints"] = CP[CP.category == "Data depletion"].groupby("month").w.sum().reindex(F.index).fillna(0)
+    F["nq_complaints"] = CP[CP.category.isin(["Poor voice / no signal", "Poor data / slow internet", "Call drops"])].groupby("month").w.sum().reindex(F.index).fillna(0).round()
+    F["dep_complaints"] = CP[CP.category == "Data depletion"].groupby("month").w.sum().reindex(F.index).fillna(0).round()
     F["breach_days"] = B.groupby("month").days.sum().reindex(F.index).fillna(0)
     F["lgas_breach"] = B.groupby("month").lga_id.nunique().reindex(F.index).fillna(0)
     K = pd.read_csv(RAW / "lga_daily_kpi.csv.gz")
@@ -103,6 +102,10 @@ def run(o=None, mr=None, pl=None):
     F["cong_new"] = F.congested_cells.diff().fillna(0)
     F.loc[F.index[-1], ["disconnections", "churn_rate"]] = np.nan  # final month has no look-ahead
     Uy = U.copy(); Uy["year"] = Uy.month.str[:4]
+    def no_yoy(k):
+        for y in k["y"]:
+            k["y"][y]["p"] = None
+        return k
     D = {"author": AUTHOR, "years": YEARS, "months": MN, "pages": []}
 
     def donut(items, center=None):
@@ -123,14 +126,14 @@ def run(o=None, mr=None, pl=None):
     dec = F.loc["2026-10"]
     pages = []
     pages.append({"id": "overview", "title": "Overview", "icon": "home", "kpis": [
-        kpi("Revenue", "wallet", "rev_total", src="Public \u00b7 Airtel filings"),
-        kpi("EBITDA margin", "trend", fn=lambda y: F.loc[ms(y), "ebitda"].sum() / F.loc[ms(y), "rev_total"].sum() * 100, fmt="pct", src="Public \u00b7 Airtel filings"),
+        kpi("Revenue", "wallet", "rev_total", src="Public + modelled Oct\u2013Dec 2026 nowcast"),
+        kpi("EBITDA margin", "trend", fn=lambda y: F.loc[ms(y), "ebitda"].sum() / F.loc[ms(y), "rev_total"].sum() * 100, fmt="pct", src="Public + modelled Oct\u2013Dec 2026 nowcast"),
         kpi("NCC lines (latest)", "users", fn=lambda y: F.loc["2026-10" if y == "2026" else f"{y}-12", "ncc_lines"], fmt="num", src="Public \u00b7 NCC"),
         kpi("ARPU / month", "coin", "arpu", how="mean", src="Public + modelled"),
         kpi("Poor-experience cost", "alert", "cost_poor_exp", good="down")],
         "area": {"title": "Revenue by month", "opts": [{"n": "Revenue", "d": series("rev_total", 1e-9, 1), "fmt": "bn"},
                                                        {"n": "EBITDA", "d": series("ebitda", 1e-9, 1), "fmt": "bn"},
-                                                       {"n": "ARPU", "d": series("arpu", 1, 0), "fmt": "ngn0", "agg": "mean"}], "src": "Public \u00b7 Airtel filings"},
+                                                       {"n": "ARPU", "d": series("arpu", 1, 0), "fmt": "ngn0", "agg": "mean"}], "src": "Public + modelled Oct\u2013Dec 2026 nowcast"},
         "donut": {"title": "Revenue mix", "d": per_year(lambda y: donut([("Data", yv("rev_data", y)), ("Voice", yv("rev_voice", y)), ("Other", yv("rev_other", y))])), "fmt": "ngn", "src": "Public \u00b7 Airtel filings"},
         "list": {"title": "LGAs: cost of poor experience", "sl": "Breaches", "cols": ["LGA", "State", "Cost", "Breaches"], "fmt": ["s", "s", "ngn", "n"],
                  "d": per_year(lambda y: [[x.lga, x.state, r(x.cost), r(x.breaches)] for x in LY[y].sort_values("cost", ascending=False).itertuples()]), "src": "Modelled"},
@@ -145,11 +148,11 @@ def run(o=None, mr=None, pl=None):
     cat_mix = lambda y: donut(CP[CP.year == y].groupby("category").w.sum().sort_values(ascending=False).items())
     res = {"2024": None, "2025": 97.6, "2026": 99.38}
     pages.append({"id": "complaints", "title": "Complaints & experience", "icon": "chat", "kpis": [
-        kpi("Complaints", "chat", "complaints", fmt="num", good="down", src="Public \u00b7 NCC totals"),
+        no_yoy(kpi("Complaints", "chat", "complaints", fmt="num", good="down", src="Public \u00b7 NCC totals")),
         kpi("Network-quality share", "signal", fn=lambda y: F.loc[ms(y), "nq_complaints"].sum() / F.loc[ms(y), "complaints"].sum() * 100, fmt="pct", good="down", src="Public + modelled"),
-        kpi("Data depletion cases", "drop", "dep_complaints", fmt="num", good="down", src="Modelled"),
+        no_yoy(kpi("Data depletion cases", "drop", "dep_complaints", fmt="num", good="down", src="Public + modelled")),
         kpi("Resolution rate", "check", fn=lambda y: res.get(y) or np.nan, fmt="pct", src="Public \u00b7 NCC"),
-        kpi("Per 10,000 customers", "users", fn=lambda y: F.loc[ms(y), "complaints"].sum() / F.loc[f"{y}-12", "subs"] * 1e4, fmt="dec", good="down")],
+        no_yoy(kpi("Per 10,000 customers", "users", fn=lambda y: F.loc[ms(y), "complaints"].sum() / F.loc[f"{y}-12", "subs"] * 1e4, fmt="dec", good="down", src="Public + modelled"))],
         "area": {"title": "Complaints by month", "opts": [{"n": "All complaints", "d": series("complaints", 1, 0), "fmt": "num"},
                                                           {"n": "Network quality", "d": series("nq_complaints", 1, 0), "fmt": "num"},
                                                           {"n": "Data depletion", "d": series("dep_complaints", 1, 0), "fmt": "num"}], "src": "NCC totals, modelled split"},
@@ -213,8 +216,8 @@ def run(o=None, mr=None, pl=None):
     qrows = [[q.quarter, q.first_month, r(q.revenue_usd_m), r(q.data_usd_m), r(q.ebitda_margin_pct, 1)] for q in Q.iloc[::-1].itertuples()]
     el = MET["elasticity"]
     pages.append({"id": "revenue", "title": "Revenue & ARPU", "icon": "chart", "kpis": [
-        kpi("Data revenue", "wifi", "rev_data", src="Public \u00b7 Airtel filings"),
-        kpi("Voice revenue", "phone", "rev_voice", src="Public \u00b7 Airtel filings"),
+        kpi("Data revenue", "wifi", "rev_data", src="Public + modelled Oct\u2013Dec 2026 nowcast"),
+        kpi("Voice revenue", "phone", "rev_voice", src="Public + modelled Oct\u2013Dec 2026 nowcast"),
         kpi("ARPU / month", "coin", "arpu", how="mean", src="Public + modelled"),
         kpi("GB per data user", "wifi", "gb_per_user", how="mean", fmt="gb"),
         kpi("Revenue per GB", "tag", "price_per_gb", how="mean", fmt="ngn0", good="down")],

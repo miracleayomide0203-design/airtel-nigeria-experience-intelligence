@@ -14,7 +14,7 @@ Airtel Nigeria is winning on money and losing on experience.
 - **Network quality** accounts for 75% of Airtel's complaints (271,896 of 361,690, Jan–Oct 2026).
 - **Poor experience now costs cash.** Since April 2026 it triggers automatic airtime compensation by LGA. Modelled naira at risk in 2026 is **₦98.7bn**.
 - **Two shocks sit on top.** Fuel prices roughly doubled from April 2026 and cut margin 130 bps. MTN is also buying IHS Towers, Airtel's main tower host.
-- **The plan:** ₦60.0bn of fixes protects **₦48.9bn a year**, with a **14.7-month payback** across 73 LGAs.
+- **The plan:** ₦60.0bn of fixes protects **₦48.7bn a year**, with a **14.8-month payback** across 77 LGAs.
 
 ## What is real and what is modelled
 
@@ -69,7 +69,7 @@ LGA search and a next-week breach watchlist (the bell) work on every page.
 | SIM-box detection | Isolation forest on call profiles | Precision 0.87 on top-ranked lines |
 | Data-depletion audit | Billed vs metered usage, 10% tolerance | 40% of cases are billing faults, the rest genuine usage |
 | Price elasticity | Log-log regression by segment with trend | Rural value -0.486, business -0.178 |
-| Fix optimiser | Greedy by payback, ₦60bn budget, 45% cap per programme | 99 fixes, 14.7-month payback |
+| Fix optimiser | Greedy by payback, ₦60bn budget, 45% cap per programme | 106 fixes, 14.8-month payback |
 
 ## Deliverables
 

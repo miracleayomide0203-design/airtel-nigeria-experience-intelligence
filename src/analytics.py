@@ -169,7 +169,7 @@ def run(d=None):
     U = d["lga_month_utilisation"].merge(L[["lga_id", "lga", "state", "metro"]], on="lga_id")
     cells = S.groupby("lga_id").cells_4g.sum()
     U["cells"] = U.lga_id.map(cells)
-    U["congested_cells"] = (U.cells * (1 - norm.cdf((.90 - U.busy_hour_util) / .06))).round(0)  # cells above 90% busy-hour load
+    U["congested_cells"] = (U.cells * (1 - norm.cdf((.92 - U.busy_hour_util) / .05))).round(0)  # cells above 92% busy-hour load
     F["congested_cells"] = U.groupby("month").congested_cells.sum()
     F["avg_util"] = U.groupby("month").busy_hour_util.mean()
     fg = S.five_g_month.dropna()

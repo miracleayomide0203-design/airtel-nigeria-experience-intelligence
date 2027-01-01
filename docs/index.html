@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Airtel Nigeria · Experience & Value Intelligence · Olumuyiwa Ayomide Olorunfemi</title>
+<meta name="description" content="Independent analysis of Airtel Nigeria by Olumuyiwa Ayomide Olorunfemi: complaints, LGA compensation exposure, fibre, energy, churn and a fix-first plan. Public data from Airtel Africa results and NCC; LGA detail modelled.">
+<meta property="og:title" content="Airtel Nigeria · Experience & Value Intelligence">
+<meta property="og:description" content="Winning on money, losing on experience: where complaints, compensation and churn come from, and a naira-costed fix-first plan. Independent analysis by Olumuyiwa Ayomide Olorunfemi.">
+<meta property="og:image" content="https://raw.githubusercontent.com/miracleayomide0203-design/airtel-nigeria-experience-intelligence/main/reports/linkedin_pngs/01_overview.png">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e40000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e40000'/%3E%3Cpath d='M14 46c8-22 15-28 20-28s9 11 17-4' fill='none' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -74,7 +81,7 @@ svg text{font-family:Inter,system-ui,sans-serif}
 .tip{position:fixed;z-index:60;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.1);border-radius:10px;padding:8px 10px;font-size:12px;min-width:110px}
 .tip b{display:block;font-size:13.5px;margin-top:2px}
 .leg{display:flex;flex-direction:column;gap:9px;flex:1;justify-content:center}
-.leg div{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;min-width:0}.leg span{flex:1;color:#3a3033;min-width:0;line-height:1.25}.leg em{display:block;font-style:normal;color:var(--mute);font-size:11px;white-space:nowrap;margin-top:1px}
+.leg div{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;min-width:0}.leg span{flex:1;color:#3a3033;min-width:0;line-height:1.25}.leg em{display:block;font-style:normal;color:var(--mute);font-size:11px;margin-top:1px}
 .leg i{margin-top:3px}
 .leg i{width:9px;height:9px;border-radius:50%;flex:none}
 .dn-wrap{display:flex;gap:14px;align-items:center;flex:1}
@@ -163,8 +170,9 @@ function comp(v,dp=2){const a=Math.abs(v);if(a>=1e12)return (v/1e12).toFixed(dp)
 function F(v,f){if(v==null||Number.isNaN(v))return '–';switch(f){case'ngn':return '₦'+comp(v);case'ngn0':return '₦'+cm(v);case'num':return Math.abs(v)>=1e6?comp(v):cm(v);case'pct':return v.toFixed(1)+'%';case'pct100':return (v*100).toFixed(2)+'%';
 case'dec':return v.toFixed(1);case'dec2':return v.toFixed(2);case'h':return v.toFixed(1)+' h';case'gb':return v.toFixed(1)+' GB';case'pb':return comp(v/1e3)+' TB';case'mo':return v.toFixed(1)+' months';case'usd':return '$'+cm(v)+'m';case'el':return v.toFixed(2);
 case'bn':return Math.abs(v)>=1000?'₦'+(v/1000).toFixed(2)+'tn':'₦'+v.toFixed(Math.abs(v)>=100?0:1)+'bn';case'm':return v.toFixed(2)+'m';case'mn':return '₦'+cm(v)+'m';case'k':return v.toFixed(1)+'k';case'days':return cm(v)+' days';case'kwh':return comp(v)+' kWh';case'n':return cm(v);default:return String(v)}}
-const srcTag=s=>{const t=/Modelled|model/.test(s)&&!/Public/.test(s)?'m':(/\+|modelled split|modelled volumes|NBS price/.test(s)?'b':'p');const lab=t==='m'?'Modelled':t==='b'?'Public + model':'Public';return `<span class="src ${t}" title="${s}">${lab}</span>`};
-const srcMini=s=>{const t=/Modelled|model/.test(s)&&!/Public/.test(s)?'m':(/\+|modelled split|modelled volumes|NBS price/.test(s)?'b':'p');return `<span class="src ${t}" title="Source: ${s}">${t==='m'?'MOD':t==='b'?'P+M':'PUB'}</span>`};
+const kind=s=>/\+|modelled split|modelled volumes|NBS price|NCC totals, modelled/.test(s)?'b':(/Modelled|model/.test(s)&&!/Public/.test(s)?'m':'p');
+const srcTag=s=>{const t=kind(s);const lab=t==='m'?'Modelled':t==='b'?'Public + model':'Public';return `<span class="src ${t}" title="${s}">${lab}</span>`};
+const srcMini=s=>{const t=kind(s);return `<span class="src ${t}" title="Source: ${s}">${t==='m'?'MOD':t==='b'?'P+M':'PUB'}</span>`};
 function tipShow(e,h){const t=$('tip');t.innerHTML=h;t.classList.remove('hide');const x=Math.min(e.clientX+14,innerWidth-t.offsetWidth-8),y=Math.max(8,e.clientY-t.offsetHeight-12);t.style.left=x+'px';t.style.top=y+'px'}
 const tipHide=()=>$('tip').classList.add('hide');
 /* nav */
@@ -208,7 +216,7 @@ function table(t,cols,rows,fmt){$('mT').textContent=t;let sk=-1,sd=1;const draw=
 $('mX').onclick=()=>$('modal').classList.add('hide');$('modal').onclick=e=>{if(e.target.id==='modal')$('modal').classList.add('hide')};
 /* hero carousel or map */
 function hero(p){const box=$('heroBox');if(p.map){$('hT').textContent=p.map.title;$('hS').innerHTML=srcTag(p.map.src);drawMap(box,p.map);return}
- const H=p.hero;$('hT').textContent='Headline';$('hS').innerHTML='';const h=H[heroI%H.length];
+ const H=p.hero;$('hT').textContent='Key facts';$('hS').innerHTML='';const h=H[heroI%H.length];
  box.innerHTML=`<div class="hero"><div class="ht"><span>${h.t}</span><span class="chip">${/Modelled/.test(h.src)?'Modelled':'Public'}</span></div><div class="hb">${h.big}</div><div class="hs">${h.sub}</div><div class="kv">${h.kv.map(k=>`<div>${k[0]}<b>${k[1]}</b></div>`).join('')}</div></div><div class="dots">${H.map((_,i)=>`<i class="${i===heroI%H.length?'on':''}" data-i="${i}"></i>`).join('')}</div>`;
  box.querySelectorAll('.dots i').forEach(d=>d.onclick=()=>{heroI=+d.dataset.i;hero(p)})}
 function drawMap(box,m){const W=Math.max(300,box.clientWidth||340),H=Math.round(W*.78),lon0=2.6,lon1=14.75,lat0=4.2,lat1=13.95,X=x=>(x-lon0)/(lon1-lon0)*W,Yv=y=>(lat1-y)/(lat1-lat0)*H;const vals=Object.values(m.d).filter(v=>v>0),mx=Math.max(...vals);
@@ -217,7 +225,7 @@ function drawMap(box,m){const W=Math.max(300,box.clientWidth||340),H=Math.round(
  const top=Object.entries(m.d).sort((a,b)=>b[1]-a[1]).slice(0,3);box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${s}</svg><div class="leg" style="flex-direction:row;flex-wrap:wrap;gap:10px;margin-top:6px">${top.map(([k,v])=>`<div><i style="background:#b30000"></i><span>${k}</span><em>${F(v,m.fmt)}</em></div>`).join('')}</div>`;
  box.querySelectorAll('path').forEach(pa=>{pa.onmousemove=e=>tipShow(e,`<span style="color:#76686b">${pa.dataset.s}</span><b>${F(m.d[pa.dataset.s]||0,m.fmt)}</b>`);pa.onmouseleave=tipHide})}
 /* detail list */
-function plist(p){const L=p.dlist;$('pT').textContent=L.title;$('pS').innerHTML=srcTag(L.src);$('plist').innerHTML=L.d.map((r,i)=>{const t=TONES[i%5];const right=r.txt!=null?`<div class="rv">${r.txt}</div>`:`<div class="rv">${F(r.v,L.fmt)}${r.d!=null?`<small class="${L.dlab?'nt':(r.d>=0?'up':'dn')}">${L.dlab?r.d.toFixed(r.d>10?1:2)+' '+L.dlab.replace(' %','%'):(r.d>=0?'↑ ':'↓ ')+Math.abs(r.d).toFixed(1)+'% YoY'}</small>`:''}</div>`;
+function plist(p){const L=p.dlist;$('pT').textContent=L.title;$('pS').innerHTML=srcTag(L.src);$('plist').innerHTML=L.d.map((r,i)=>{const t=TONES[i%5];const right=r.txt!=null?`<div class="rv">${r.txt}</div>`:`<div class="rv">${F(r.v,L.fmt)}${r.d!=null?`<small class="${L.dlab?'nt':(r.d>=0?'up':'dn')}">${L.dlab?r.d.toFixed(1)+'% '+L.dlab.replace(' %',''):(r.d>=0?'↑ ':'↓ ')+Math.abs(r.d).toFixed(1)+'% YoY'}</small>`:''}</div>`;
  return `<div class="li"><div class="rk" style="background:${t[1]};color:${t[0]}">${String(r.n).replace(/[^A-Z0-9]/gi,'').slice(0,2).toUpperCase()}</div><div><b>${r.n}</b><small>${r.sub||''}</small></div>${right}</div>`}).join('')}
 /* diverging bars */
 function bars(p){const B=p.bars,el=$('bars');$('bT').textContent=B.title;$('bS').innerHTML=srcTag(B.src);const d=B.d[Y],labs=B.labels||D.months,n=labs.length;const bf=B.bigfmt||B.fmt;const bg=B.big[Y];
